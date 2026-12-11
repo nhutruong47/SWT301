@@ -1,58 +1,59 @@
 
-# PRISMA Flow Diagram – IEEE Xplore
+# PRISMA Flow Diagram
 
-## Main database search
+## A. IEEE Xplore
 
 ```mermaid
 flowchart TD
-    A["Records identified from IEEE Xplore<br/>n = 217"] 
-    B["Records screened by title and abstract<br/>n = 217"]
+    A["Records identified from IEEE Xplore<br/>n = 217"]
+    B["Records screened<br/>n = 217"]
     C["Records excluded at V1<br/>n = 196"]
-    D["Records retained as INCLUDE at V1<br/>n = 21"]
-    E["Records not carried forward to the V2 list<br/>n = 4<br/>(discrepancy to verify)"]
-    F["Records listed for full-text assessment<br/>n = 17"]
-    G["Full-text reports not available<br/>n = 4"]
-    H["Full-text reports assessed<br/>n = 13"]
-    I["Studies included from IEEE Xplore<br/>n = 13"]
+    D["Records marked INCLUDE at V1<br/>n = 21"]
+    E["Records listed in V2 for further assessment<br/>n = 17"]
+    F["Records not carried forward to V2<br/>n = 4<br/>(Reason not documented)"]
+    G["Records excluded at V2<br/>n = 4"]
+    H["Studies included from IEEE Xplore<br/>n = 13"]
 
     A --> B
     B --> C
     B --> D
     D --> E
     D --> F
-    F --> G
-    F --> H
-    H --> I
-
-    classDef included fill:#d5f5e3,stroke:#239b56,color:#145a32
-    classDef excluded fill:#fce4e4,stroke:#cb4335,color:#78281f
-    class I included
-    class C,E,G excluded
+    E --> G
+    E --> H
 ```
 
-## Snowballing
+## B. Snowballing
 
 ```mermaid
 flowchart TD
-    S["Records identified through snowballing<br/>n = 61"]
-    S1["Records excluded at title/abstract screening<br/>n = 41"]
-    S2["Records included from snowballing<br/>n = 4"]
-    S3["Records awaiting final decision<br/>n = 16"]
+    A["Records identified through snowballing<br/>n = 61"]
+    B["Records excluded<br/>n = 41"]
+    C["Records included<br/>n = 4"]
+    D["Records with uncertain decision<br/>n = 15"]
+    E["Records pending decision<br/>n = 1"]
 
-    S --> S1
-    S --> S2
-    S --> S3
-
-    classDef included fill:#d5f5e3,stroke:#239b56,color:#145a32
-    classDef excluded fill:#fce4e4,stroke:#cb4335,color:#78281f
-    classDef pending fill:#fff2cc,stroke:#d6b656,color:#7d6608
-    class S2 included
-    class S1 excluded
-    class S3 pending
+    A --> B
+    A --> C
+    A --> D
+    A --> E
 ```
 
-## Final included studies
+## C. Overall included studies
 
-- IEEE Xplore: 13 studies
-- Snowballing: 4 studies
-- Total included studies: 17
+```mermaid
+flowchart TD
+    A["IEEE Xplore included studies<br/>n = 13"]
+    B["Snowballing included studies<br/>n = 4"]
+    C["Total included studies<br/>n = 17"]
+
+    A --> C
+    B --> C
+```
+
+## Notes
+
+- Duplicate records: Not documented in the source workbook.
+- Four records marked INCLUDE in V1 were not present in V2. Their reasons were not documented.
+- Snowballing records with UNSURE or PENDING decisions were not counted as included studies.
+- Total included studies: 17 (13 from IEEE Xplore and 4 from snowballing).
