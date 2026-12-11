@@ -1,1 +1,87 @@
 
+PRISMA Flow Diagram & Screening Report
+Researcher: Lê Đức Dần
+Student ID: SE180750
+Database: IEEE Xplore
+Search date: December 10–11, 2026
+Additional search method: Backward and forward snowballing
+1. Screening Summary
+Screening stage	Records
+Records identified from IEEE Xplore	217
+Duplicate records detected by title/DOI	0
+Records screened (V1)	217
+Records excluded at V1	1200
+Records marked INCLUDE at V1	17
+Records documented in V2	17
+Records excluded at V2	4
+Records included after V2	13
+Records identified through snowballing	61
+Snowballing records marked INCLUDE	4
+Total included in final review	17
+2. PRISMA Flow Diagram
+
+IDENTIFICATION
+──────────────────────────────────────────────
+Records identified from IEEE Xplore (n = 217)
+Records identified through snowballing (n = 61)
+
+                    │
+                    ▼
+SCREENING – DATABASE SEARCH
+──────────────────────────────────────────────
+Records screened at V1 (n = 217)
+                    │
+          ┌─────────┴─────────┐
+          ▼                   ▼
+Records excluded       Records marked INCLUDE
+at V1 (n = 200)        at V1 (n = 17)
+                              │
+                              ▼
+                    Records documented in V2
+                              (n = 17)
+                              │
+                    ┌─────────┴─────────┐
+                    ▼                   ▼
+             Excluded at V2      Included after V2
+                (n = 4)               (n = 13)
+
+
+SCREENING – SNOWBALLING
+──────────────────────────────────────────────
+Records identified through snowballing (n = 61)
+                   │
+          ┌─────────────────┐
+          ▼                  ▼
+      EXCLUDE        INCLUDE
+       (n=57)            (n=4)
+
+
+FINAL INCLUSION
+──────────────────────────────────────────────
+Included from database screening (n = 13)
+Included from snowballing (n = 4)
+
+                    │
+                    ▼
+          TOTAL INCLUDED (n = 17)
+
+3. Screening Results
+V1 – Title and Abstract Screening
+
+A total of 217 records were collected from IEEE Xplore. After checking titles and abstracts against the screening criteria, 200 records were excluded, while 17 records were marked as INCLUDE.
+
+V2 – Full-text Screening
+
+The V2 worksheet contains 17 records. Among these, 13 were included after full-text assessment, while 4 were excluded because they did not meet the full-text screening requirements.
+
+Snowballing
+
+The Snowball worksheet contains 61 records:
+- 57 records were excluded.
+- 4 records were marked INCLUDE.
+The four included snowballing records are forward-search results.
+4. Final Result
+17 papers included
+The final evidence set contains 17 papers:
+- 13 papers from the main IEEE Xplore screening process.
+- 4 papers identified through forward snowballing.
