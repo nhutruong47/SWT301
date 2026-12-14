@@ -1,0 +1,26 @@
+name: Check contribution
+
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  contribution:
+    name: Check branch and commits
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check branch and list files by commit
+        env:
+          CONTRIBUTION_BRANCH: ${{ github.head_ref || github.ref_name }}
+          CONTRIBUTION_BASE: ${{ github.event.pull_request.base.sha || 'refs/remotes/origin/main' }}
+          CONTRIBUTION_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: node .github/scripts/check-contribution.cjs
