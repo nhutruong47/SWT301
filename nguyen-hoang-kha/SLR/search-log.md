@@ -115,3 +115,11 @@ Rà lại 84 hồ sơ đang mở, gồm 64 ACM và 20 snowball. Tra DOI, kiểm 
 Thêm hai bài ACM vào V2 (`ACM-000149`, `ACM-000228`) và loại hai bài ACM (`ACM-000246` theo EC-N, `ACM-000342` theo IC-P). Còn 80 hồ sơ đang mở, gồm 60 ACM và 20 snowball. Tổng sau lượt này là 56 bài ACM và 28 bài snowball. [PRISMA Flow](prisma-flow.pdf)
 
 Đã rà và chấm sơ bộ 62 bài theo bốn câu. Mỗi ô có bằng chứng ghi trang, bảng hoặc mục. Ô chưa đủ căn cứ được đánh dấu để nhóm đối chiếu sau. [Bảng đánh giá chất lượng](quality-appraisal.csv)
+
+## Lượt tiếp theo trên 80 hồ sơ ngày 14/12/2026
+
+Tìm theo tiêu đề, đối chiếu 79 DOI qua OpenAlex, tra nguồn mở qua Semantic Scholar và dò tiêu đề/DOI trong 202 PDF duy nhất có sẵn. Rà thêm trang nhà xuất bản, chương trình hội nghị, kho tác giả và dữ liệu đi kèm ở những hồ sơ có đầu mối. Nhật ký ghi nguồn, quyết định và phần còn thiếu của cả 80 hồ sơ. [Nhật ký 80 hồ sơ](search-data/screening-followup-80.csv)
+
+Chuyển `SB-0209` sang INCLUDE. Hồ sơ TIFS và bản tác giả arXiv v2 cùng tám tác giả theo cùng thứ tự, cùng phương pháp LOVA và cùng các mức cải thiện nêu trong tóm tắt, dù tựa bài khác nhau. Kết quả P/R/F1 trích theo Table 2 của bản tác giả, với đơn vị là dòng mã. Hai tập C gồm Big-Vul và CVEFixes-C. [Hồ sơ công bố](https://doi.org/10.1109/TIFS.2026.3725564) · [Bản tác giả](https://arxiv.org/html/2410.15288v2#S5.T2)
+
+Còn 79 hồ sơ chưa chốt. Trong đó 42 hồ sơ chưa mở được toàn văn, 10 chưa khớp bản công bố, 21 chưa đủ bằng chứng về phạm vi hoặc phương pháp và 6 chưa đọc được bảng hoặc hình thực nghiệm. Mỗi hồ sơ được đếm theo một vướng mắc chính. Tập INCLUDE hiện có 85 bài. [PRISMA Flow](prisma-flow.pdf)
