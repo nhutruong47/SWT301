@@ -1,0 +1,109 @@
+# Search log — ACM DL
+
+Nhật ký dưới đây ghi lại truy vấn ACM DL ngày 07/12/2026 và các mốc xử lý đến 09/12/2026. Các tên tệp minh chứng trong phần lịch sử là tên trong hồ sơ làm việc. Tiến độ sàng lọc ngày 14/12/2026 được ghi trong [PRISMA Flow](prisma-flow.pdf) và [Evidence Table](evidence-table.csv).
+
+Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangkok. Các quyết định trên tập 393 được chốt bởi người dùng. Bất thường P03 giữ trong log, không coi Missing Records chưa biết là 0.
+
+## A01
+
+- **Search ID**: A01
+- **Database**: ACM DL
+- **Collection**: Not verified
+- **Search Query**:
+- **Search Field**: Not applied
+- **Year Filter**: Not applied
+- **Search Date**: 2026-12-07T16:10:37.803000Z
+- **Total Results**:
+- **Records Retrieved**: 0
+- **Missing Records**:
+- **Status**: Access later recovered
+- **Search URL**: https://dl.acm.org/search/advanced
+- **Evidence or Screenshot**: evidence/acm_advanced_cookie_dialog.jpg
+- **Notes**: Initial AX state showed transient Cloudflare verification. At screenshot capture, the page had already reached a Cookiebot dialog. Access later recovered; this was not an executed query.
+
+## A02
+
+- **Search ID**: A02
+- **Database**: ACM DL
+- **Collection**: Not verified
+- **Search Query**:
+- **Search Field**: Not applied
+- **Year Filter**: Not applied
+- **Search Date**: 2026-12-07T16:10:42.895000Z
+- **Total Results**:
+- **Records Retrieved**: 0
+- **Missing Records**:
+- **Status**: Access later recovered
+- **Search URL**: https://dl.acm.org/
+- **Evidence or Screenshot**: evidence/acm_home_cloudflare.jpg
+- **Notes**: Initial home page showed Cloudflare verification. Access later recovered automatically. This access attempt is not an executed query.
+
+## P01
+
+- **Search ID**: P01
+- **Database**: ACM DL
+- **Collection**: ACM Full-Text Collection
+- **Search Query**: [Title: 'flawfinder'] OR [Title: 'cppcheck'] AND [E-Publication Date: (01/01/2020 TO 12/31/2026)]
+- **Search Field**: Title
+- **Year Filter**: 2020-01 through 2026-12 (UI month precision)
+- **Search Date**: 2026-12-07T16:25:40.318000Z
+- **Total Results**: 0
+- **Records Retrieved**: 0
+- **Missing Records**: 0
+- **Status**: Completed pilot
+- **Search URL**: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Title&text1=%22Flawfinder%22+OR+%22Cppcheck%22&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026
+- **Evidence or Screenshot**: evidence/acm_pilot_query_response.txt
+- **Notes**: Narrow Title-only pilot, not the final review search. Zero displayed results does not imply no relevant studies exist. UI E-publication date filter has month precision.
+
+## P02
+
+- **Search ID**: P02
+- **Database**: ACM DL
+- **Collection**: ACM Full-Text Collection
+- **Search Query**: [[Abstract: 'static analysis'] OR [Abstract: 'static code analysis'] OR [Abstract: 'static program analysis'] OR [Abstract: 'static analyzer'] OR [Abstract: 'static analyzers'] OR [Abstract: 'static analysis tools'] OR [Abstract: 'sast']] AND [[Abstract: 'vulnerability'] OR [Abstract: 'vulnerabilities'] OR [Abstract: 'vulnerability detection'] OR [Abstract: 'software security'] OR [Abstract: 'security weakness'] OR [Abstract: 'security weaknesses'] OR [Abstract: 'security flaw'] OR [Abstract: 'security flaws']] AND [E-Publication Date: (01/01/2020 TO 12/31/2026)]
+- **Search Field**: Abstract
+- **Year Filter**: 2020-01 through 2026-12 (UI month precision)
+- **Search Date**: 2026-12-07T16:26:36.038000Z
+- **Total Results**: 372
+- **Records Retrieved**: 372
+- **Missing Records**: 0
+- **Status**: All result rows captured
+- **Search URL**: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026
+- **Evidence or Screenshot**: evidence/acm_P02_page_19.txt
+- **Notes**: All 372 result rows captured across 19 pages; 372 distinct DOI URLs. Initial page-16 verification later recovered automatically. Export All Results failed; public UI pagination used. Raw is preserved before deduplication.
+
+## P03
+
+- **Search ID**: P03
+- **Database**: ACM DL
+- **Collection**: ACM Full-Text Collection
+- **Search Query**: [[[Abstract: 'static analysis'] OR [Abstract: 'static code analysis'] OR [Abstract: 'static program analysis'] OR [Abstract: 'static analyzer'] OR [Abstract: 'static analyzers'] OR [Abstract: 'static analysis tools'] OR [Abstract: 'sast']] AND [[Abstract: 'vulnerability'] OR [Abstract: 'vulnerabilities'] OR [Abstract: 'vulnerability detection'] OR [Abstract: 'software security'] OR [Abstract: 'security weakness'] OR [Abstract: 'security weaknesses'] OR [Abstract: 'security flaw'] OR [Abstract: 'security flaws']]] OR [Abstract: 'flawfinder'] OR [Abstract: 'cppcheck'] OR [Abstract: 'big-vul'] OR [Abstract: 'bigvul'] OR [Abstract: 'big vul'] AND [E-Publication Date: (01/01/2020 TO 12/31/2026)]
+- **Search Field**: Abstract
+- **Year Filter**: 2020-01 through 2026-12 (UI month precision)
+- **Search Date**: 2026-12-07T16:51:58.959000Z
+- **Total Results**: 393
+- **Records Retrieved**: 393
+- **Missing Records**:
+- **Status**: Audit pending: repeated DOI
+- **Search URL**: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%28%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29%29+OR+%22Flawfinder%22+OR+%22Cppcheck%22+OR+%22Big-Vul%22+OR+%22BigVul%22+OR+%22Big+Vul%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026
+- **Evidence or Screenshot**: evidence/acm_P03_last_page.txt
+- **Notes**: All 393 result positions read across 20 pages, but only 392 distinct DOI URLs: PAGENT repeats across pages 9 and 10. One P02 DOI was not seen in P03. Recheck blocked by Cloudflare; distinct-membership completeness is not certified. Missing Records is left unknown. See pagination_anomaly.json.
+
+## Sau loại trùng và thay đổi mẫu ngày 08/12/2026
+
+765 dòng thu thô được giữ trong `00_raw_export.csv`; 372 dòng trùng có Duplicate Log; `01_all_records.csv` là tập sau loại trùng 393 dòng. Giữ Paper ID ACM-xxxxxx đã có làm record_id xuyên 01 → 02 → 03. Đây là bổ sung ID truy vết trên hồ sơ đã thu, không giả sử ID đã tồn tại trong bản xuất ACM gốc.
+Đã đọc trực quan RBL-1 trên trang gốc sau khi người dùng cung cấp quyền truy cập. Đổi tên/cột CSV theo đúng Bước 3–6; query/metadata và quyết định vòng 1 được bảo toàn. near_rq dùng chữ P/I/C/O, không dùng điểm.
+Bốn nhóm cách tải ở Bước 5 đã đọc. Chưa gửi yêu cầu tác giả và chưa hoàn tất mọi phương pháp/mốc chờ cho từng bài; không áp EC-A. Tiếp tục tìm bản mở hợp pháp; không tuyên bố đã thực hiện những phương pháp chưa làm.
+RQ card SP27-W3-07 đã đối chiếu đúng đề tài. Danh mục 20 bài trên thẻ chỉ là ứng viên, không tự INCLUDE; chưa nhập chúng như bản ghi ACM khi chưa có bằng chứng tìm từ ACM.
+
+## Seed và snowballing
+
+Ngày 08/12, seed còn là ứng viên và chỉ có citation OpenAlex 111. Ngày 09/12, người dùng xác nhận cô chốt 47 INCLUDE để chuyển sang snowball; biên bản `../../snowball_20261209/protocol-amendment.md` ghi rõ phạm vi thay đổi, bảo toàn 145 hồ sơ gốc chưa chốt. Chọn seed ACM-000369 (I C O) đã INCLUDE vòng 2; Semantic Scholar Graph API ngày 09/12 trả 84 citations. Không dùng số OpenAlex thay cho điều kiện citation này.
+Quy tắc: 1 seed/người, INCLUDE vòng 2, ≥3 yếu tố, citation khoảng 10–200; ưu tiên SLR/danh mục References dài hoặc bài mới ba năm; phá hòa theo số yếu tố → khớp I và O → citation/năm → năm. Một lượt lùi và tiến, không đệ quy.
+
+API `/paper/DOI:10.1145/3475716.3475781` xác minh paperId `4a32300bcb56923943512d7d667c68f8be97ca5e`; `/references` trả 67 dòng, `/citations` trả 84 dòng. PDF seed có 68 References. Bỏ 3 graph matches sai và thêm 4 mục PDF bị thiếu, còn 152 hồ sơ hợp lệ. Gộp 2 report trùng phiên bản và bỏ 4 hồ sơ đã có trong 393, còn 146 ứng viên mới. V1: 96 EXCLUDE, 6 INCLUDE, 44 Unsure. V2 trên 50 giữ lại: 12 INCLUDE, 7 EXCLUDE, 12 Unsure, 19 PENDING. Tổng đã xác nhận 47 + 12 = 59, không cộng 31 hồ sơ chờ. Các phản hồi API, nguồn PDF, mapping 68 References, CSV và kiểm chứng nằm trong `../../snowball_20261209/`. Không gửi yêu cầu full-text cho tác giả; không tuyên bố đã thử đủ bốn nhóm cách cho từng bài và không áp EC-A.
+
+## Kiểm chéo
+
+Đã tạo mẫu ngẫu nhiên 79/393 record (ceil 20%), seed 30220261208, gồm cả INCLUDE/Unsure và EXCLUDE. Tệp `crosscheck/round1_blind.csv` không chứa quyết định/lý do của reviewer đầu. Chưa có người thứ hai đánh giá, vì vậy chưa có agreement rate.
+Đã chọn 3 paper trích thử ACM-000014, ACM-000361, ACM-000369 để thành viên khác trích độc lập. Các dòng evidence hiện có là bản nháp trước calibration; dừng trích xuất hàng loạt cho đến khi đối chiếu. Không dùng tác nhân này làm reviewer độc lập thứ hai.
