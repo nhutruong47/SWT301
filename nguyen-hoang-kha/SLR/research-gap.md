@@ -8,7 +8,7 @@ Trên 100 phiên bản hàm C/C++ từ 50 cặp trước và sau sửa trong Big
 
 ## Khoảng trống nghiên cứu
 
-Khoảng trống là phép đánh giá ghép cặp trên Big-Vul để đo khả năng phân biệt bản trước và sau sửa. Trong 82 bài đã sàng lọc và các nguồn đối chiếu dưới đây, chưa xác minh được nghiên cứu báo cáo Accuracy ở cấp hàm cho cả Flawfinder và Cppcheck trên cùng tập cặp cố định, với cấu hình mặc định, quy tắc cảnh báo thống nhất và nhãn âm suy ra cho bản sau sửa. [Evidence Table của 82 bài](evidence-table.csv)
+Khoảng trống là phép đánh giá ghép cặp trên Big-Vul để đo khả năng phân biệt bản trước và sau sửa. Trong 84 bài đạt sàng lọc và các nguồn đối chiếu dưới đây, chưa xác minh được nghiên cứu báo cáo Accuracy ở cấp hàm cho cả Flawfinder và Cppcheck trên cùng tập cặp cố định, với cấu hình mặc định, quy tắc cảnh báo thống nhất và nhãn âm suy ra cho bản sau sửa. Hai bài thêm trong lượt này đánh giá trên UEFI và Juliet/SV-COMP. [Evidence Table của 84 bài](evidence-table.csv)
 
 | Bài | Bằng chứng | Phần câu hỏi còn mở |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Khoảng trống là phép đánh giá ghép cặp trên Big-Vul để đo khả
 | `ACM-000014` · Lipp và cộng sự (2022) | Figures 5–6 tổng hợp tỷ lệ lỗ hổng phát hiện và tỷ lệ hàm bị cảnh báo trên Magma và các chương trình C được chọn. Phép đo phát hiện có xét loại lỗ hổng. [DOI](https://doi.org/10.1145/3533767.3534380) | Đối chiếu dự đoán của từng công cụ với nhãn của cả hai phiên bản hàm Big-Vul. |
 | `ACM-000043` · Steenhoek và cộng sự (2024) | Table 3a báo F1 phân loại hàm của DeepDFA trên Big-Vul là 68,26%. Bảng này so sánh các mô hình học máy. [DOI](https://doi.org/10.1145/3597503.3623345) | Kết quả cho cặp Flawfinder và Cppcheck theo quy tắc cảnh báo đã chọn. |
 
-## Nguồn đối chiếu ngoài tập 82 bài
+## Nguồn đối chiếu ngoài tập 84 bài
 
 - **Bian và cộng sự (2026), bản arXiv v4.** Table 6 báo Accuracy trên Big-Vul là 92,42% cho Cppcheck và 90,10% cho Flawfinder. Phụ lục A mô tả ba nhóm kiểm tra được bật thêm cho Cppcheck. Bảng báo kết quả tổng hợp, còn câu hỏi của đề tài cần kết quả trên các cặp trước và sau sửa với cùng quy tắc cảnh báo. [Bài báo, Phụ lục A và Table 6](https://arxiv.org/html/2601.02438v4)
 - **Cai và cộng sự (2025), bản Research Square v1.** Table 3 báo Precision, Recall và F1 cho cả Cppcheck và Flawfinder khi phân loại hàm trên Big-Vul. Bài mô tả thêm việc dùng các phiên bản đã vá để đánh giá khả năng giải thích của SAVED. [Bài báo, Table 3](https://assets-eu.researchsquare.com/files/rs-6887893/v1_covered_9a747e20-46d2-45dd-bc3d-23f8a0b2d478.pdf#page=17)
@@ -29,4 +29,4 @@ Khoảng trống là phép đánh giá ghép cặp trên Big-Vul để đo khả
 - Dùng Accuracy làm chỉ số chính và báo thêm Precision, Recall, F1 cùng TP, TN, FP và FN cho từng công cụ. Ghi cả số cặp mà công cụ phân loại đúng hai phiên bản để thấy khả năng phân biệt trước và sau sửa.
 - Lưu mã cặp và kiểm tra mẫu trùng. Với nhãn âm suy ra, ghi rõ giả định là bản vá xử lý lỗ hổng mục tiêu trong cặp. Các vấn đề về tính duy nhất và độ tin cậy của nhãn đã được ghi nhận trong nghiên cứu chất lượng dữ liệu phần mềm. [Croft và cộng sự (2023)](https://rolandcroft.github.io/assets/publications/ICSE_23.pdf)
 
-Tập tài liệu cá nhân đã rà đến 14/12 có 82 bài. Bảng trích xuất ghi 147 kết quả định lượng từ 70 bài. Còn 84 hồ sơ đang mở và Evidence Table đang chờ kiểm chéo độc lập. [Bảng kết quả định lượng](numeric-results.csv)
+Tập tài liệu cá nhân đến 14/12 có 84 bài. Bảng trích xuất ghi 149 kết quả định lượng từ 72 bài. Còn 80 hồ sơ đang mở và Evidence Table đang chờ kiểm chéo độc lập. [Bảng kết quả định lượng](numeric-results.csv) · [Nhật ký rà hồ sơ](search-data/screening-followup-84.csv)

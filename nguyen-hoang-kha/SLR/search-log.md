@@ -107,3 +107,11 @@ API `/paper/DOI:10.1145/3475716.3475781` xác minh paperId `4a32300bcb5692394351
 
 Đã tạo mẫu ngẫu nhiên 79/393 record (ceil 20%), seed 30220261208, gồm cả INCLUDE/Unsure và EXCLUDE. Tệp `crosscheck/round1_blind.csv` không chứa quyết định/lý do của reviewer đầu. Chưa có người thứ hai đánh giá, vì vậy chưa có agreement rate.
 Đã chọn 3 paper trích thử ACM-000014, ACM-000361, ACM-000369 để thành viên khác trích độc lập. Các dòng evidence hiện có là bản nháp trước calibration; dừng trích xuất hàng loạt cho đến khi đối chiếu. Không dùng tác nhân này làm reviewer độc lập thứ hai.
+
+## Rà tiếp V2 ngày 14/12/2026
+
+Rà lại 84 hồ sơ đang mở, gồm 64 ACM và 20 snowball. Tra DOI, kiểm khả năng truy cập PDF mở và đọc đúng phiên bản ở những hồ sơ tìm được nguồn. Bảng rà ghi riêng DOI, nguồn, trang hoặc mục và điều còn thiếu ở từng hồ sơ. [Nhật ký 84 hồ sơ](search-data/screening-followup-84.csv)
+
+Thêm hai bài ACM vào V2 (`ACM-000149`, `ACM-000228`) và loại hai bài ACM (`ACM-000246` theo EC-N, `ACM-000342` theo IC-P). Còn 80 hồ sơ đang mở, gồm 60 ACM và 20 snowball. Tổng sau lượt này là 56 bài ACM và 28 bài snowball. [PRISMA Flow](prisma-flow.pdf)
+
+Đã rà và chấm sơ bộ 62 bài theo bốn câu. Mỗi ô có bằng chứng ghi trang, bảng hoặc mục. Ô chưa đủ căn cứ được đánh dấu để nhóm đối chiếu sau. [Bảng đánh giá chất lượng](quality-appraisal.csv)
