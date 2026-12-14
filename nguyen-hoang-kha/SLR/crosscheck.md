@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | Chấm mù V1 | [79/393 hồ sơ ACM](crosscheck/round1-blind.csv), mẫu đã lập với seed `30220261208`. | Chờ người kiểm thứ hai. |
 | Hiệu chỉnh cách trích | [3 bài ACM-000014, ACM-000361 và ACM-000369](crosscheck/calibration-blind.csv). | Chờ người kiểm thứ hai điền bảng độc lập. |
-| Kiểm chéo Evidence Table | [Mẫu 17 bài](crosscheck/evidence-blind.csv) đã lấy từ 82 bài ở lượt trước. Số bài trong mẫu đạt 20% của 85 bài hiện có. Khi chọn mẫu, ưu tiên ACM-000369, SB-0129, SB-0202 rồi lấy ngẫu nhiên 14 bài với seed `30220261214`. | Chờ nhóm kiểm chéo. |
+| Kiểm chéo Evidence Table | [Mẫu 17 bài](crosscheck/evidence-blind.csv) đã lấy từ 82 bài ở lượt trước. Khi chọn mẫu, ưu tiên ACM-000369, SB-0129, SB-0202 rồi lấy ngẫu nhiên 14 bài với seed `30220261214`. Ngưỡng 20% trên 87 bài hiện tại là 18 bài khi làm tròn lên. | Chờ nhóm bổ sung một bài vào mẫu và kiểm chéo. |
 
 Gửi từng mẫu mù cho người kiểm. Với V1, dùng cùng [tiêu chí IC/EC](screening-criteria.md), ghi `INCLUDE`, `EXCLUDE` hoặc `Unsure`, lý do, người kiểm và ngày. Với trích xuất, ghi giá trị, đơn vị và Table/Figure hoặc trang nguồn vào mẫu. Giữ phần đánh giá đầu tiên riêng cho đến khi người kiểm nộp kết quả.
 

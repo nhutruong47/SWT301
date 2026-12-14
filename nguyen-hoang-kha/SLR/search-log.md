@@ -123,3 +123,12 @@ Tìm theo tiêu đề, đối chiếu 79 DOI qua OpenAlex, tra nguồn mở qua 
 Chuyển `SB-0209` sang INCLUDE. Hồ sơ TIFS và bản tác giả arXiv v2 cùng tám tác giả theo cùng thứ tự, cùng phương pháp LOVA và cùng các mức cải thiện nêu trong tóm tắt, dù tựa bài khác nhau. Kết quả P/R/F1 trích theo Table 2 của bản tác giả, với đơn vị là dòng mã. Hai tập C gồm Big-Vul và CVEFixes-C. [Hồ sơ công bố](https://doi.org/10.1109/TIFS.2026.3725564) · [Bản tác giả](https://arxiv.org/html/2410.15288v2#S5.T2)
 
 Còn 79 hồ sơ chưa chốt. Trong đó 42 hồ sơ chưa mở được toàn văn, 10 chưa khớp bản công bố, 21 chưa đủ bằng chứng về phạm vi hoặc phương pháp và 6 chưa đọc được bảng hoặc hình thực nghiệm. Mỗi hồ sơ được đếm theo một vướng mắc chính. Tập INCLUDE hiện có 85 bài. [PRISMA Flow](prisma-flow.pdf)
+
+## Rà tiếp 79 hồ sơ ngày 14/12/2026
+
+Ưu tiên 6 hồ sơ thiếu bảng hoặc hình và 10 hồ sơ chưa khớp bản công bố. Đối chiếu 78 DOI và nơi lưu bản đọc do OpenAlex liệt kê. Với `SB-0079`, đối chiếu thêm chương trình SecAssure và trang kỷ yếu Springer. [Nhật ký 79 hồ sơ](search-data/screening-followup-79.csv)
+
+- `ACM-000087` chuyển INCLUDE. Chương 4 của luận án Raphael Muniz xác nhận chính nghiên cứu WTT công bố tại SBES 2021 và dẫn đúng DOI. Table 4.3 báo kết quả cho 61 cảnh báo đã kiểm từ 103 cảnh báo chọn ban đầu trên sáu dự án C. Chương 5 của luận án là một thí nghiệm riêng. [Bài SBES](https://doi.org/10.1145/3474624.3474633) · [Chương 4 của luận án](https://dspace.sti.ufcg.edu.br/bitstream/riufcg/27229/3/RAPHAEL%20DE%20CARVALHO%20MUNIZ%20%E2%80%93%20TESE%20PPGCC%202022.pdf#page=79)
+- `ACM-000282` chuyển INCLUDE. PDF 7 trang ở kho CISPA in đúng DOI EuroSec. Table 2 báo kết quả rà ứng viên trên từng dự án, gồm Expat. Table 3 báo tỷ lệ biên dịch truy vấn trong thí nghiệm đa ngôn ngữ. [Bài EuroSec](https://doi.org/10.1145/3803525.3804978) · [PDF qua kho CISPA](https://doi.org/10.60882/cispa.32772210.v1)
+
+Tổng hiện có 87 bài INCLUDE. Còn 77 hồ sơ chưa chốt, gồm 42 hồ sơ chưa mở được toàn văn, 9 chưa khớp bản công bố, 21 chưa đủ căn cứ về phạm vi hoặc phương pháp và 5 chưa đọc được bảng hoặc hình kết quả. [PRISMA Flow](prisma-flow.pdf)
