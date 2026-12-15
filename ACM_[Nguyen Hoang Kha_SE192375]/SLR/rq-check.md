@@ -1,14 +1,12 @@
 # Kiểm chứng RQ — phần của Nguyễn Hoàng Kha (SE192375)
 
-**Nguồn phụ trách:** ACM Digital Library (ACM DL) và snowballing · **Lớp bổ sung:** Chưa có phân công L1/L2/L3 · **Ngày:** 2026-12-15
+**Nguồn phụ trách:** ACM Digital Library (ACM DL) và snowballing · **Lớp bổ sung:** Không · **Ngày:** 2026-12-15
 
 ## 1. Bảng đối chiếu paper (ứng viên từ nguồn của tôi)
 
 **RQ dùng để đối chiếu** theo [bản của nhóm trên GitHub](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/tran-tien-dung/SLR/rq-check.md). Chưa đối chiếu được nguyên văn với thẻ đăng ký.
 
 > Trong một mẫu cố định gồm 100 hàm C/C++ có lỗ hổng từ Big-Vul, tỷ lệ của từng nhóm CWE trong các hàm mà Flawfinder chạy hợp lệ và không phát cảnh báo chênh bao nhiêu điểm phần trăm so với tỷ lệ tương ứng trong toàn bộ cùng mẫu?
-
-**Kết luận phần của tôi.** Trong 11 bài đối chiếu, chưa thấy bài nào báo trực tiếp cả hai tỷ lệ cho cùng một mẫu. Gần nhất là **VulTeller** và **Hinrichs và cộng sự** (cùng 2/4). VulTeller báo kết quả theo dòng. Hinrichs và cộng sự báo tổng số hàm bỏ sót và công bố dữ liệu đủ để tính gần đúng chênh lệch theo từng mã CWE. Bảng tính lại ở dưới cho thấy cần phân biệt rõ nhãn âm tính với một lần chạy hợp lệ có 0 cảnh báo.
 
 **Cách chấm.** ✓ là khớp, — là chưa khớp hoặc chưa có bằng chứng. Mỗi dòng chỉ tính những yếu tố cùng xuất hiện trong nghiên cứu đó. Điểm ở đây phản ánh nội dung tác giả đã báo cáo.
 
@@ -42,7 +40,35 @@ E05 là ứng viên thứ sáu của nhóm, từ OpenAlex và Google Scholar. PR
 | W7-1 · Belozerov và cs. (2026), [Secure coding with AI – from detection to repair](https://link.springer.com/content/pdf/10.1007/s10664-026-10812-8.pdf#page=33) | — | ✓ | — | — | “One threat concerns incomplete vulnerability detection.” (§7.1, tr. 33) | **1/4.** Bảng 6–7, tr. 12 ghi 679 vấn đề tiềm ẩn do Flawfinder báo trên 1.315 tệp C/C++ từ DevGPT. Một tệp có thể có nhiều cảnh báo. |
 | W7-2 · Zhao và cs. (2026), [Retrieval-Augmented Semantic Mapping for Vulnerability Detection via Multi-View Code Similarity](https://doi.org/10.3390/electronics15030612) | — | ✓ | — | — | “Our experiments are currently limited to C/C++.” (§6.2, tr. 22) | **1/4.** 435 cặp kiểm thử PrimeVul. Bảng 3, tr. 15 báo recall 0,2897 và F1 0,3679 của Flawfinder. Thiếu số đếm theo CWE trên hai tập cần so sánh. |
 
+**Kết luận phần của tôi:** Chưa có phản chứng trực tiếp trong 11 bài đã đối chiếu. Từ nguồn cá nhân, **VulTeller (SB-0129)** khớp 2/4 yếu tố (P, I). Từ nguồn IEEE của nhóm, **Hinrichs và cộng sự (PRI01)** cũng khớp 2/4 (P, I). Cả hai đều thiếu phép so sánh tỷ lệ CWE mà nhóm đang hỏi. VulTeller báo kết quả theo dòng. PRI01 có dữ liệu để ước tính chênh lệch theo nhãn âm tính, nhưng thiếu xác nhận lượt chạy hợp lệ với 0 cảnh báo (xem mục 3).
+
 **Nhận định về tính mới.** Theo quy tắc lấy số yếu tố khớp cao nhất trong từng bài, mức 2/4 gợi ý `new` trong phạm vi 11 bài đã đối chiếu. Nhận định cá nhân này phù hợp với [bản rà soát của Tống Vỹ Thuận](https://github.com/nhutruong47/SWT301/blob/324b7d5283106e270b3462473e8cecda3b5feebb/SenmaticScholar_%5BTong%20Vy%20Thuan_SE194643%5D/rq_check.md), còn chờ đối chiếu thẻ RQ và các nguồn khác. C và O khác nhau vì phép đo thành phần CWE trong nhóm không cảnh báo cần mốc là toàn bộ cùng mẫu. Điểm “Gần RQ” ở RBL-1 dùng tiêu chí khác. Dữ liệu của PRI01 cho phép tái tính một phiên bản gần với RQ, nên riêng việc đổi cỡ mẫu thành 100 hàm chưa đủ để khẳng định tính mới.
+
+## 2. Lớp tìm kiếm bổ sung (nếu được phân công)
+
+Bản đồ bằng chứng của nhóm có 29 bài và còn để trống người phụ trách các ứng viên. Chưa thấy phân công L1/L2/L3 cho Kha. Phần dưới ghi riêng lượt tìm bài gần đây và kiểm tra phản chứng ngày 15/12/2026. [Search log](search-log.md) lưu đủ 13 truy vấn. Số mục trả về chỉ tính trong từng lượt tìm trên web, chưa loại trùng giữa các lượt.
+
+| Lượt | Truy vấn nguyên văn | Số mục | Kết quả đối chiếu |
+| --- | --- | ---: | --- |
+| T1 | `"Flawfinder" "Big-Vul" "CWE" "false negatives" after:2025-12-14 before:2026-12-16` | 12 | Zhao và cs. (2026) dùng PrimeVul, khớp I. |
+| T2 | `"Flawfinder" "CWE" C C++ static analysis tools empirical evaluation vulnerability detection after:2025-12-14 before:2026-12-16` | 18 | Li và cs. (2026) đã có trong bảng gộp, không đếm thêm. |
+| T8 | `"Flawfinder" "CWE" "2026" empirical study C/C++ static code analysis security false negatives vulnerability detection benchmark 2026 FSE ISSTA ICSE ASE arxiv` | 18 | Belozerov và cs. (2026) đo trên tệp, khớp I. |
+| T11 | `"Flawfinder" "Big-Vul" "CWE" "missed" OR "false negatives" OR "did not improve" distribution C/C++` | 13 | Chưa thấy kết quả âm trả lời trực tiếp RQ trong các bài giữ lại. |
+| T12 | `"Impact of Identifier Normalization on Vulnerability Detection Techniques" "Flawfinder" threats Big-Vul PDF` | 7 | Kiểm tra lại PRI01 và dữ liệu gốc, khớp P và I. |
+| T13 | `"Flawfinder" "CWE distribution" "BigVul" "functions" "no warnings"` | 0 | Chưa có kết quả từ truy vấn hẹp này. |
+
+**Kết quả tìm bổ sung:** Chưa thấy phản chứng trực tiếp trong các bài giữ lại. Chọn hai bài mới có số liệu thực nghiệm về cùng công cụ trên C/C++, một bài trên mã từ DevGPT và một bài trên các cặp hàm PrimeVul. Không bài nào trong hai bài đạt 3/4. Phạm vi tìm kiếm này chưa đủ để loại trừ mọi phản chứng ngoài tập đã đọc.
+
+## 3. Ghi chú khả thi từ các paper tôi đọc
+
+| Vấn đề | Bằng chứng và việc cần chốt với nhóm |
+| --- | --- |
+| Dữ liệu và mã có sẵn | [VulTeller](https://github.com/zhangj111/VulTeller/tree/6737e1b021e3f0938449a0569e5b91a50cfa8dbb) cho phép kiểm tra nhãn CWE trên tập kiểm thử. [Kho PRI01](https://github.com/tuhh-softsec/Impact-of-Identifier-Normalization-on-Vulnerability-Detection-Techniques/tree/b03006eae5c5862798334155330170f9980a9b17) có kết quả phân loại từng bản ghi. [Gói tái lập của Lipp và cs.](https://doi.org/10.5281/zenodo.6515687) có thể dùng để đối chiếu quy ước đánh giá. Cần lưu phiên bản Big-Vul, mã hàm, phiên bản công cụ và cấu hình đã dùng cho mẫu của nhóm. |
+| Cỡ mẫu các bài đã dùng | VulTeller có 10.811 hàm, trong đó 1.082 hàm thuộc tập kiểm thử. PRI01 có 2.201 hàm mang nhãn có lỗ hổng từ ba dự án trong bảng Flawfinder bản gốc. Các hàm có thể trùng giữa hai nghiên cứu do cùng lấy từ Big-Vul, nên giữ riêng hai mẫu số. |
+| Khó khăn tác giả báo cáo | Steenhoek và cs. (§6, tr. 10) nêu nguy cơ sai nhãn và thiên lệch chọn mẫu. Hinrichs và cs. (§VI, tr. 7) lưu ý việc thu nhỏ dữ liệu có thể hạn chế khả năng khái quát. Cần lưu cả tiêu chí chọn hàm và số nhãn thiếu để đánh giá hai rủi ro này. |
+| Mẫu 100 hàm | Chốt danh sách hàm và quy tắc gộp mã CWE trước khi đếm. Định nghĩa cách xử lý nhãn thiếu hoặc nhiều nhãn. Với N = 100, mỗi hàm tương ứng 1 điểm phần trăm trên toàn mẫu. Trong nhóm không cảnh báo, mỗi hàm tương ứng 100/M điểm phần trăm. Báo cả số đếm và mẫu số để người đọc thấy độ nhạy của nhóm nhỏ. |
+| Chất lượng phép đo | Tách trạng thái chạy lỗi, chạy hợp lệ có cảnh báo và chạy hợp lệ không cảnh báo. Giữ mốc là toàn bộ 100 hàm đã chốt, báo riêng số lượt lỗi và loại chúng khỏi nhóm 0 cảnh báo. Không dùng kiểm định hai mẫu độc lập vì nhóm 0 cảnh báo nằm trong toàn mẫu. |
+| Chi phí và giới hạn | Phép đếm từ CSV không cần API LLM. Chưa có số liệu đáng tin cậy về thời gian và chi phí chạy trên đúng 100 hàm của nhóm. Cần dự trù thời gian chuẩn hóa nhãn, xử lý lỗi và kiểm tra lại các mã hiếm. Cần đánh giá riêng cỡ mẫu nếu muốn kiểm định theo từng mã. |
 
 ### So sánh tỷ lệ CWE trong hai bộ dữ liệu công khai
 
@@ -210,27 +236,3 @@ Ví dụ, **183/1.082** hàm kiểm thử mang mã CWE-119. Muốn tính Δ cầ
 Nhóm 210 bản ghi không có mã cụ thể gồm 83 ô trống, 70 nhãn `CWE ID NOT FOUND`, 46 nhãn `<NA>`, 9 nhãn `NVD-CWE-OTHER` và 2 nhãn `NVD-CWE-NOINFO`. Cũng như với 63 mã cụ thể, không có thông tin để xác định nhóm 0 cảnh báo.
 
 </details>
-
-## 2. Lớp tìm kiếm bổ sung (nếu được phân công)
-
-Bản đồ bằng chứng của nhóm có 29 bài và còn để trống người phụ trách các ứng viên. Chưa thấy phân công L1/L2/L3 cho Kha. Phần dưới ghi riêng lượt tìm bài gần đây và kiểm tra phản chứng ngày 15/12/2026. [Search log](search-log.md) lưu đủ 13 truy vấn. Số mục trả về chỉ tính trong từng lượt tìm trên web, chưa loại trùng giữa các lượt.
-
-| Lượt | Truy vấn nguyên văn | Số mục | Kết quả đối chiếu |
-| --- | --- | ---: | --- |
-| T1 | `"Flawfinder" "Big-Vul" "CWE" "false negatives" after:2025-12-14 before:2026-12-16` | 12 | Zhao và cs. (2026) dùng PrimeVul, khớp I. |
-| T2 | `"Flawfinder" "CWE" C C++ static analysis tools empirical evaluation vulnerability detection after:2025-12-14 before:2026-12-16` | 18 | Li và cs. (2026) đã có trong bảng gộp, không đếm thêm. |
-| T8 | `"Flawfinder" "CWE" "2026" empirical study C/C++ static code analysis security false negatives vulnerability detection benchmark 2026 FSE ISSTA ICSE ASE arxiv` | 18 | Belozerov và cs. (2026) đo trên tệp, khớp I. |
-| T11 | `"Flawfinder" "Big-Vul" "CWE" "missed" OR "false negatives" OR "did not improve" distribution C/C++` | 13 | Chưa thấy kết quả âm trả lời trực tiếp RQ trong các bài giữ lại. |
-| T12 | `"Impact of Identifier Normalization on Vulnerability Detection Techniques" "Flawfinder" threats Big-Vul PDF` | 7 | Kiểm tra lại PRI01 và dữ liệu gốc, khớp P và I. |
-| T13 | `"Flawfinder" "CWE distribution" "BigVul" "functions" "no warnings"` | 0 | Chưa có kết quả từ truy vấn hẹp này. |
-
-Chọn hai bài mới có số liệu thực nghiệm về cùng công cụ trên C/C++, một bài trên mã từ DevGPT và một bài trên các cặp hàm PrimeVul. Không bài nào trong hai bài đạt 3/4. Phạm vi tìm kiếm này chưa đủ để loại trừ mọi phản chứng ngoài tập đã đọc.
-
-## 3. Ghi chú khả thi từ các paper tôi đọc
-
-| Vấn đề | Bằng chứng và việc cần chốt với nhóm |
-| --- | --- |
-| Dữ liệu và mã có sẵn | [VulTeller](https://github.com/zhangj111/VulTeller/tree/6737e1b021e3f0938449a0569e5b91a50cfa8dbb) cho phép kiểm tra nhãn CWE trên tập kiểm thử. [Kho PRI01](https://github.com/tuhh-softsec/Impact-of-Identifier-Normalization-on-Vulnerability-Detection-Techniques/tree/b03006eae5c5862798334155330170f9980a9b17) có kết quả phân loại từng bản ghi. [Gói tái lập của Lipp và cs.](https://doi.org/10.5281/zenodo.6515687) có thể dùng để đối chiếu quy ước đánh giá. Cần lưu phiên bản Big-Vul, mã hàm, phiên bản công cụ và cấu hình đã dùng cho mẫu của nhóm. |
-| Mẫu 100 hàm | Chốt danh sách hàm và quy tắc gộp mã CWE trước khi đếm. Định nghĩa cách xử lý nhãn thiếu hoặc nhiều nhãn. Với N = 100, mỗi hàm tương ứng 1 điểm phần trăm trên toàn mẫu. Trong nhóm không cảnh báo, mỗi hàm tương ứng 100/M điểm phần trăm. Báo cả số đếm và mẫu số để người đọc thấy độ nhạy của nhóm nhỏ. |
-| Chất lượng phép đo | Tách trạng thái chạy lỗi, chạy hợp lệ có cảnh báo và chạy hợp lệ không cảnh báo. Giữ mốc là toàn bộ 100 hàm đã chốt, báo riêng số lượt lỗi và loại chúng khỏi nhóm 0 cảnh báo. Không dùng kiểm định hai mẫu độc lập vì nhóm 0 cảnh báo nằm trong toàn mẫu. |
-| Chi phí và giới hạn | Phép đếm từ CSV không cần API LLM. Chưa có số liệu đáng tin cậy về thời gian và chi phí chạy trên đúng 100 hàm của nhóm. Cần dự trù thời gian chuẩn hóa nhãn, xử lý lỗi và kiểm tra lại các mã hiếm. Cần đánh giá riêng cỡ mẫu nếu muốn kiểm định theo từng mã. |
