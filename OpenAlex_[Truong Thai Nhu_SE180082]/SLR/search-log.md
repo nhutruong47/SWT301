@@ -41,6 +41,6 @@ Lướt tiêu đề và chỉ thêm ứng viên có tín hiệu về SAST, cản
 
 ## Kiểm chéo cá nhân
 
-Đã tạo [phiếu vòng 1 không lộ quyết định cũ](crosscheck-r1-blind.csv): 34/171 hồ sơ (19,9%), gồm 30 từ phễu chính và 4 từ P07. Lấy mẫu ngẫu nhiên phân tầng không hoàn lại, seed ghi trong nhật ký cá nhân trên máy; mỗi tầng xếp theo `record_id` trước khi lấy mẫu. Phân tầng theo nguồn và nhãn V1 (INCLUDE/UNSURE hoặc EXCLUDE). Đây là **số được chọn**, không phải số đã kiểm. Chưa có người kiểm, số bất đồng hoặc tỷ lệ đồng thuận. Xem [hướng dẫn và phiếu kiểm chéo](crosscheck.md).
+Đã tạo [phiếu vòng 1 không lộ quyết định cũ](crosscheck-r1-blind.csv): 34/171 hồ sơ (19,9%), gồm 30 từ phễu chính và 4 từ P07. Lấy mẫu ngẫu nhiên phân tầng không hoàn lại, seed ghi trong nhật ký cá nhân trên máy; mỗi tầng xếp theo `record_id` trước khi lấy mẫu. Phân tầng theo nguồn và nhãn V1 (INCLUDE/UNSURE hoặc EXCLUDE). Đây là **số được chọn**, không phải số đã kiểm. Theo xác nhận của Như, hai bên đã kiểm xong; chưa có số hồ sơ đã kiểm, số bất đồng hoặc tỷ lệ đồng thuận để ghi vào [biên bản kiểm chéo](crosscheck.md).
 
 Bản phiếu trên GitHub không sao chép tóm tắt nguồn. Người kiểm dùng bản cá nhân gửi riêng nếu cần tóm tắt, hoặc tra DOI/URL.

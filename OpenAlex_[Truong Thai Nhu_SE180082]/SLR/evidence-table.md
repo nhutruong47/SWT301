@@ -2,7 +2,9 @@
 
 **Họ tên:** Trương Thái Như · **MSSV:** SE180082
 
-**Phạm vi:** 16 bài có `v2_decision = INCLUDE` trong [03_final_included.csv](03_final_included.csv): 13 bài từ OpenAlex và 3 bài từ Snowball P07. Đây là bản trích xuất từ tập INCLUDE hiện tại, **chưa kiểm chéo độc lập** và chưa phải tập cuối của PRISMA. Mã E giữ nguyên theo [bản đồ bằng chứng](rq-evidence-map.md); `tr.` là số trang của bản PDF dùng đối chiếu, không phải số trang in của ấn phẩm.
+**Phạm vi:** 16 bài có `v2_decision = INCLUDE` trong [03_final_included.csv](03_final_included.csv): 13 bài từ OpenAlex và 3 bài từ Snowball P07. Đây là bản trích xuất từ tập INCLUDE hiện tại, chưa phải tập cuối của PRISMA. Hai bên đã kiểm chéo xong theo xác nhận của Như; [biên bản](crosscheck.md) chưa có kết quả đối chiếu chi tiết. Mã E giữ nguyên theo [bản đồ bằng chứng](rq-evidence-map.md); `tr.` là số trang của bản PDF dùng đối chiếu, không phải số trang in của ấn phẩm.
+
+**Xem tài liệu:** [Danh mục 16 bài và link đọc](papers/README.md).
 
 | Paper | Tool/LLM | Dataset thực nghiệm | Metric | Đối chứng | Kết quả có thể đối chiếu | Code | Hạn chế tác giả nêu | Gần RQ (`near_rq`) | Tin cậy |
 |---|---|---|---|---|---|---|---|---|---|
@@ -30,4 +32,4 @@ Bản công khai không kèm PDF. DOI dẫn đến trang nguồn của bài, kh�
 - **Tin cậy:** bốn dấu theo thứ tự **(1)** thiết kế rõ, gồm phép so và số lượt; **(2)** nêu tập dữ liệu và cỡ mẫu; **(3)** có đối chứng hoặc mốc so sánh; **(4)** metric và cách đo đủ rõ. `✓` = có căn cứ, `—` = không đủ căn cứ để tính điểm. **Cao** = 3–4, **Vừa** = 2, **Thấp** = 0–1. Đây là chấm sơ bộ chất lượng mô tả và thiết kế, không dùng để thay đổi IC/EC.
 - **Gần RQ:** 16/16 giá trị lấy từ cột `near_rq` trong CSV 03, đồng bộ với CSV 02. Chấm độ gần với RQ hiện tại: **P** có dữ liệu thực nghiệm lỗi bảo mật C/C++ (gần phạm vi, không nhất thiết Big-Vul); **I** thật sự chạy Flawfinder, kể cả ở đối chứng; **C** dùng phân bố CWE trên toàn bộ cùng mẫu làm mốc; **O** có phép đo cảnh báo cấp hàm có thể đối chiếu với RQ, không tính F1, TPR, tổng cảnh báo hoặc số CVE không phát hiện thay cho kết quả nhóm hàm 0 cảnh báo. Điểm gần không phải độ tin cậy hay quyết định IC/EC. **E01 và E07 đạt ≥3/4 trong 16 bài này**: ưu tiên kiểm phản chứng; chưa phải kết luận đã trả lời RQ.
 - **N/A** = chưa tìm hoặc chưa xác minh được thông tin trong bản đọc. **Không so** chỉ dùng nếu bài thực sự không có đối chứng. Cả 16 dòng trên có đối chứng hoặc mốc so sánh đã ghi rõ; không gộp các kết quả khác dataset, metric hoặc đơn vị phân tích.
-- **Kiểm chéo chưa thực hiện:** có thể trích thử E01, E07 và E11 để thống nhất mẫu số, đơn vị và cách ghi metric. Sau đó người kiểm chéo độc lập đối chiếu **ít nhất 4/16 bài**, ưu tiên bài Gần RQ ≥3/4. Hai bản đọc E14 và E16 là chương luận án của tác giả, không phải PDF ấn phẩm nhà xuất bản.
+- **Kiểm chéo:** hai bên báo đã hoàn thành. Checklist yêu cầu đối chiếu **ít nhất 4/16 bài**; danh sách và số ô thực tế được kiểm chưa được cung cấp để xác nhận mức này. Hai bản đọc E14 và E16 là chương luận án của tác giả, không phải PDF ấn phẩm nhà xuất bản.
