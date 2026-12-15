@@ -1,6 +1,6 @@
 # Search log — ACM DL
 
-Nhật ký dưới đây ghi lại truy vấn ACM DL ngày 07/12/2026 và các mốc xử lý đến 09/12/2026. Năm tệp minh chứng được liên kết ở mục tương ứng. Tiến độ sàng lọc ngày 14/12/2026 được ghi trong [PRISMA Flow](prisma-flow.pdf) và [Evidence Table](evidence-table.csv).
+Nhật ký dưới đây ghi lại truy vấn ACM DL ngày 07/12/2026 và các mốc xử lý đến 09/12/2026. Năm tệp minh chứng được liên kết ở mục tương ứng. Tiến độ sàng lọc ngày 14/12/2026 được ghi trong [PRISMA Flow](prisma-flow.md) và [Evidence Table](evidence-table.md).
 
 Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangkok. Các quyết định trên tập 393 được chốt bởi người dùng. Bất thường P03 giữ trong log, không coi Missing Records chưa biết là 0.
 
@@ -91,7 +91,7 @@ Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangk
 
 ## Sau loại trùng và thay đổi mẫu ngày 08/12/2026
 
-765 dòng thu thô được giữ trong `00_raw_export.csv`; 372 dòng trùng có Duplicate Log; `01_all_records.csv` là tập sau loại trùng 393 dòng. Giữ Paper ID ACM-xxxxxx đã có làm record_id xuyên 01 → 02 → 03. Đây là bổ sung ID truy vết trên hồ sơ đã thu, không giả sử ID đã tồn tại trong bản xuất ACM gốc.
+765 dòng thu thô được giữ trong `00_raw_export.csv`; 372 dòng trùng có Duplicate Log; `01_all_records.csv` ở thời điểm đó là tập ACM sau loại trùng, gồm 393 dòng. Giữ Paper ID ACM-xxxxxx đã có làm record_id xuyên 01 → 02 → 03. Đây là bổ sung ID truy vết trên hồ sơ đã thu, không giả sử ID đã tồn tại trong bản xuất ACM gốc.
 Đã đọc trực quan RBL-1 trên trang gốc sau khi người dùng cung cấp quyền truy cập. Đổi tên/cột CSV theo đúng Bước 3–6; query/metadata và quyết định vòng 1 được bảo toàn. near_rq dùng chữ P/I/C/O, không dùng điểm.
 Bốn nhóm cách tải ở Bước 5 đã đọc. Chưa gửi yêu cầu tác giả và chưa hoàn tất mọi phương pháp/mốc chờ cho từng bài; không áp EC-A. Tiếp tục tìm bản mở hợp pháp; không tuyên bố đã thực hiện những phương pháp chưa làm.
 RQ card SP27-W3-07 đã đối chiếu đúng đề tài. Danh mục 20 bài trên thẻ chỉ là ứng viên, không tự INCLUDE; chưa nhập chúng như bản ghi ACM khi chưa có bằng chứng tìm từ ACM.
@@ -132,3 +132,7 @@ Còn 79 hồ sơ chưa chốt. Trong đó 42 hồ sơ chưa mở được toàn 
 - `ACM-000282` chuyển INCLUDE. PDF 7 trang ở kho CISPA in đúng DOI EuroSec. Table 2 báo kết quả rà ứng viên trên từng dự án, gồm Expat. Table 3 báo tỷ lệ biên dịch truy vấn trong thí nghiệm đa ngôn ngữ. [Bài EuroSec](https://doi.org/10.1145/3803525.3804978) · [PDF qua kho CISPA](https://doi.org/10.60882/cispa.32772210.v1)
 
 Tổng hiện có 87 bài INCLUDE. Còn 77 hồ sơ chưa chốt, gồm 42 hồ sơ chưa mở được toàn văn, 9 chưa khớp bản công bố, 21 chưa đủ căn cứ về phạm vi hoặc phương pháp và 5 chưa đọc được bảng hoặc hình kết quả. [PRISMA Flow](prisma-flow.pdf)
+
+## Bố cục hồ sơ nộp
+
+Ba CSV ở cấp thư mục chính dùng chung `record_id` cho ACM và snowball. Danh sách đầu vào và V1 có 393 hồ sơ ACM cùng 252 hồ sơ snowball. Danh sách cuối có 58 bài ACM và 29 bài snowball. Cột `source` ghi hướng snowball. Ngày thu của hồ sơ snowball được để trống khi bản ghi gốc thiếu ngày. [Danh sách đầu vào](01_all_records.csv) · [Quyết định V1](02_after_screening_v1.csv) · [Tập INCLUDE](03_final_included.csv)

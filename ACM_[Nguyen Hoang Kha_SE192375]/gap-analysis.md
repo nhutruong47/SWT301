@@ -1,6 +1,6 @@
-# Research gap cá nhân
+# Phân tích khoảng trống nghiên cứu
 
-Nguyễn Hoàng Kha · SWT301 · SP27-W3-07 · 14/12/2026
+Nguyễn Hoàng Kha · SE192375 · SWT301 · SP27-W3-07 · 14/12/2026
 
 ## Câu hỏi nghiên cứu
 
@@ -8,7 +8,7 @@ Trên 100 phiên bản hàm C/C++ từ 50 cặp trước và sau sửa trong Big
 
 ## Khoảng trống nghiên cứu
 
-Khoảng trống là phép đánh giá ghép cặp trên Big-Vul để đo khả năng phân biệt bản trước và sau sửa. Trong 87 bài đạt sàng lọc và các nguồn đối chiếu dưới đây, chưa xác minh được nghiên cứu báo cáo Accuracy ở cấp hàm cho cả Flawfinder và Cppcheck trên cùng tập cặp cố định, với cấu hình mặc định, quy tắc cảnh báo thống nhất và nhãn âm suy ra cho bản sau sửa. [Evidence Table của 87 bài](evidence-table.csv)
+Khoảng trống là phép đánh giá ghép cặp trên Big-Vul để đo khả năng phân biệt bản trước và sau sửa. Trong 87 bài đạt sàng lọc và các nguồn đối chiếu dưới đây, chưa xác minh được nghiên cứu báo cáo Accuracy ở cấp hàm cho cả Flawfinder và Cppcheck trên cùng tập cặp cố định, với cấu hình mặc định, quy tắc cảnh báo thống nhất và nhãn âm suy ra cho bản sau sửa. [Evidence Table của 87 bài](evidence-table.md)
 
 | Bài | Bằng chứng | Phần câu hỏi còn mở |
 | --- | --- | --- |

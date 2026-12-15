@@ -1,6 +1,6 @@
-# Tiêu chí sàng lọc cá nhân
+# Tiêu chí chọn và loại bài (IC/EC)
 
-Áp dụng cho đề tài SP27-W3-07. Mỗi hồ sơ được giữ mã `record_id` qua các vòng. [Search Log](search-log.md) · [Dữ liệu sàng lọc](search-data)
+Áp dụng cho đề tài SP27-W3-07. Mỗi hồ sơ được giữ mã `record_id` qua các vòng. [Search Log](search-log.md) · [Hồ sơ sau sàng lọc](03_final_included.csv)
 
 | Mã | Cách áp dụng |
 | --- | --- |
