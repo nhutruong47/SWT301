@@ -2,7 +2,9 @@
 
 Nguyễn Hoàng Kha · SE192375 · SP27-W3-07
 
-Bảng gồm 87 bài INCLUDE, mỗi bài một dòng. Có 165 kết quả định lượng từ 75 bài. Nhóm sẽ kiểm chéo trích xuất và điểm tin cậy ở lượt sau. [CSV 10 cột](evidence-table-review.csv) · [Bảng chi tiết](evidence-table.csv) · [Số liệu định lượng](numeric-results.csv) · [Chấm chất lượng](quality-appraisal.csv)
+> Cột “Gần RQ” và danh sách cuối bảng dùng tiêu chí RBL-1 về Accuracy của Flawfinder và Cppcheck. Xem [đối chiếu tuần 7](rq-check.md) cho câu hỏi về tỷ lệ CWE trong nhóm không có cảnh báo.
+
+Bảng gồm 87 bài INCLUDE, mỗi bài một dòng. Có 165 kết quả định lượng từ 75 bài. Nhóm sẽ kiểm chéo trích xuất và điểm tin cậy ở lượt sau. [CSV 10 cột](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/ACM_%5BNguyen%20Hoang%20Kha_SE192375%5D/SLR/evidence-table-review.csv) · [Bảng chi tiết](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/ACM_%5BNguyen%20Hoang%20Kha_SE192375%5D/SLR/evidence-table.csv) · [Số liệu định lượng](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/ACM_%5BNguyen%20Hoang%20Kha_SE192375%5D/SLR/numeric-results.csv) · [Chấm chất lượng](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/ACM_%5BNguyen%20Hoang%20Kha_SE192375%5D/SLR/quality-appraisal.csv)
 
 | Paper | Tool/LLM | Dataset | Metric | Đối chứng | Kết quả | Code | Hạn chế | Gần RQ | Tin cậy |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -94,10 +96,10 @@ Bảng gồm 87 bài INCLUDE, mỗi bài một dòng. Có 165 kết quả địn
 | ACM-000087 · Towards a Technique to Detect Weaknesses in C Programs (2021) · [Nguồn](<https://doi.org/10.1145/3474624.3474633>) | Weaknesses Testing (WTT) với Flawfinder | Cảnh báo trong sáu dự án C mã nguồn mở | TP/TN/FP/FN và P/R/F1 ở cấp cảnh báo | Rà mã thủ công làm nhãn tham chiếu cho các cảnh báo được kiểm | Table 4.3 báo 22 dương tính đúng, 2 dương tính sai, 36 âm tính đúng và 1 âm tính sai. F1 xấp xỉ 0,94 trên 61 cảnh báo đã kiểm. Chương 4 của luận án, §4.2–4.3, Tables 4.2–4.3. https://dspace.sti.ufcg.edu.br/bitstream/riufcg/27229/3/RAPHAEL%20DE%20CARVALHO%20MUNIZ%20%E2%80%93%20TESE%20PPGCC%202022.pdf#page=79 | Chưa xác minh liên kết code ở lượt này | Flawfinder là đầu vào của WTT. Thước đo tính trên cảnh báo được chọn của sáu dự án C. Câu hỏi đề tài cần so sánh Flawfinder và Cppcheck trên cặp hàm Big-Vul. | I | Cao (tạm) · 3/4 tiêu chí có bằng chứng |
 | ACM-000282 · DNA: Automated Vulnerability Variant Detection through AI-Synthesized Queries (2026) · [Nguồn](<https://doi.org/10.1145/3803525.3804978>) | DNA và CodeQL | 11 CVE trên các dự án mã nguồn mở. Table 2 có Expat, VLC, FFmpeg và React. | Số ứng viên đã rà, tỷ lệ biên dịch truy vấn | Naive LLM trong so sánh tỷ lệ biên dịch ở Table 3. | Trên Expat, Table 2 ghi 4 ứng viên biến thể qua rà soát. Table 3 báo tỷ lệ biên dịch của đối chứng là 12,0% và của DNA là 44,4% trong thí nghiệm đa ngôn ngữ. PDF CISPA tr. 5–6, Tables 2–3 (tr. 78–79 bản công bố). https://doi.org/10.60882/cispa.32772210.v1 | Chưa xác minh liên kết code ở lượt này | Đếm ứng viên được rà ở từng dự án và tỷ lệ biên dịch truy vấn. Thí nghiệm có nhiều ngôn ngữ. Đề tài cần Accuracy ở cấp hàm trên Big-Vul. | Không | Cao · 4/4 tiêu chí có bằng chứng |
 
-## Bài khớp ít nhất ba yếu tố của RQ
+## Bài khớp ít nhất ba yếu tố của RQ ở vòng RBL-1
 
 - `ACM-000369` · I C O
 - `SB-0129` · P I C
 - `SB-0202` · P C O
 
-[Phân tích khoảng trống](gap-analysis.md) · [Danh mục toàn văn](papers/papers-index.csv)
+[Phân tích khoảng trống](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/ACM_%5BNguyen%20Hoang%20Kha_SE192375%5D/SLR/gap-analysis.md) · [Danh mục toàn văn](papers/papers-index.csv)
