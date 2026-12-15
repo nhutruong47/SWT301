@@ -1,6 +1,6 @@
 # Search log — ACM DL
 
-Nhật ký dưới đây ghi lại truy vấn ACM DL ngày 07/12/2026 và các mốc xử lý đến 09/12/2026. Các tên tệp minh chứng trong phần lịch sử là tên trong hồ sơ làm việc. Tiến độ sàng lọc ngày 14/12/2026 được ghi trong [PRISMA Flow](prisma-flow.pdf) và [Evidence Table](evidence-table.csv).
+Nhật ký dưới đây ghi lại truy vấn ACM DL ngày 07/12/2026 và các mốc xử lý đến 09/12/2026. Năm tệp minh chứng được liên kết ở mục tương ứng. Tiến độ sàng lọc ngày 14/12/2026 được ghi trong [PRISMA Flow](prisma-flow.pdf) và [Evidence Table](evidence-table.csv).
 
 Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangkok. Các quyết định trên tập 393 được chốt bởi người dùng. Bất thường P03 giữ trong log, không coi Missing Records chưa biết là 0.
 
@@ -18,7 +18,7 @@ Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangk
 - **Missing Records**:
 - **Status**: Access later recovered
 - **Search URL**: https://dl.acm.org/search/advanced
-- **Evidence or Screenshot**: evidence/acm_advanced_cookie_dialog.jpg
+- **Evidence or Screenshot**: [Ảnh hộp thoại cookie ACM](evidence/acm_advanced_cookie_dialog.jpg)
 - **Notes**: Initial AX state showed transient Cloudflare verification. At screenshot capture, the page had already reached a Cookiebot dialog. Access later recovered; this was not an executed query.
 
 ## A02
@@ -35,7 +35,7 @@ Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangk
 - **Missing Records**:
 - **Status**: Access later recovered
 - **Search URL**: https://dl.acm.org/
-- **Evidence or Screenshot**: evidence/acm_home_cloudflare.jpg
+- **Evidence or Screenshot**: [Ảnh xác minh bảo mật tại trang chủ ACM](evidence/acm_home_cloudflare.jpg)
 - **Notes**: Initial home page showed Cloudflare verification. Access later recovered automatically. This access attempt is not an executed query.
 
 ## P01
@@ -52,7 +52,7 @@ Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangk
 - **Missing Records**: 0
 - **Status**: Completed pilot
 - **Search URL**: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Title&text1=%22Flawfinder%22+OR+%22Cppcheck%22&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026
-- **Evidence or Screenshot**: evidence/acm_pilot_query_response.txt
+- **Evidence or Screenshot**: [Kết quả truy vấn thử P01](evidence/acm_pilot_query_response.txt)
 - **Notes**: Narrow Title-only pilot, not the final review search. Zero displayed results does not imply no relevant studies exist. UI E-publication date filter has month precision.
 
 ## P02
@@ -69,7 +69,7 @@ Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangk
 - **Missing Records**: 0
 - **Status**: All result rows captured
 - **Search URL**: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026
-- **Evidence or Screenshot**: evidence/acm_P02_page_19.txt
+- **Evidence or Screenshot**: [Kết quả trang 19 của P02](evidence/acm_P02_page_19.txt)
 - **Notes**: All 372 result rows captured across 19 pages; 372 distinct DOI URLs. Initial page-16 verification later recovered automatically. Export All Results failed; public UI pagination used. Raw is preserved before deduplication.
 
 ## P03
@@ -86,7 +86,7 @@ Nguồn tìm chính: ACM Full-Text Collection; ngày tìm 07/12/2026, Asia/Bangk
 - **Missing Records**:
 - **Status**: Audit pending: repeated DOI
 - **Search URL**: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%28%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29%29+OR+%22Flawfinder%22+OR+%22Cppcheck%22+OR+%22Big-Vul%22+OR+%22BigVul%22+OR+%22Big+Vul%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026
-- **Evidence or Screenshot**: evidence/acm_P03_last_page.txt
+- **Evidence or Screenshot**: [Kết quả trang cuối của P03](evidence/acm_P03_last_page.txt)
 - **Notes**: All 393 result positions read across 20 pages, but only 392 distinct DOI URLs: PAGENT repeats across pages 9 and 10. One P02 DOI was not seen in P03. Recheck blocked by Cloudflare; distinct-membership completeness is not certified. Missing Records is left unknown. See pagination_anomaly.json.
 
 ## Sau loại trùng và thay đổi mẫu ngày 08/12/2026

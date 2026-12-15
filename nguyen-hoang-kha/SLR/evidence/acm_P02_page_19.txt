@@ -1,0 +1,636 @@
+- link "skip to main content":
+  - /url: "#skip-to-main-content"
+- banner:
+  - navigation:
+    - list:
+      - link "ACM Digital Library home":
+        - /url: /
+        - img "ACM Digital Library home"
+  - navigation:
+    - list:
+      - link " Sign in":
+        - /url: /action/showLogin?redirectUri=%2Faction%2FdoSearch%3FfillQuickSearch%3Dfalse%26target%3Dadvanced%26expand%3Ddl%26field1%3DAbstract%26text1%3D%2528%2522static%2Banalysis%2522%2BOR%2B%2522static%2Bcode%2Banalysis%2522%2BOR%2B%2522static%2Bprogram%2Banalysis%2522%2BOR%2B%2522static%2Banalyzer%2522%2BOR%2B%2522static%2Banalyzers%2522%2BOR%2B%2522static%2Banalysis%2Btools%2522%2BOR%2B%2522SAST%2522%2529%2BAND%2B%2528%2522vulnerability%2522%2BOR%2B%2522vulnerabilities%2522%2BOR%2B%2522vulnerability%2Bdetection%2522%2BOR%2B%2522software%2Bsecurity%2522%2BOR%2B%2522security%2Bweakness%2522%2BOR%2B%2522security%2Bweaknesses%2522%2BOR%2B%2522security%2Bflaw%2522%2BOR%2B%2522security%2Bflaws%2522%2529%26AfterMonth%3D1%26AfterYear%3D2020%26BeforeMonth%3D12%26BeforeYear%3D2026%26startPage%3D18%26pageSize%3D20
+  - link "menu drawer":
+    - /url: "#global-menu"
+  - text:   
+  - generic: 
+  - heading "Search Results" [level=1]
+  - generic: Search within (Premium feature)
+  - generic "Quick Search":
+    - generic: Search
+    - combobox "Enter a text or select an option":
+      - searchbox "Search"
+    - button "Search": 
+  - generic: Advanced Search (Premium feature)
+  - link "Advanced Search":
+    - /url: "#"
+- main:
+  - generic:                 
+  - text: "372"
+  - generic: "Results for:"
+  - text: "[[Abstract: \"static analysis\"] OR [Abstract: \"static code analysis\"] OR [Abstract: \"static program analysis\"] OR [Abstract: \"static analyzer\"] OR [Abstract: \"static analyzers\"] OR [Abstract: \"static analysis tools\"] OR [Abstract: \"sast\"]] AND [[Abstract: \"vulnerability\"] OR [Abstract: \"vulnerabilities\"] OR [Abstract: \"vulnerability detection\"] OR [Abstract: \"software security\"] OR [Abstract: \"security weakness\"] OR [Abstract: \"security weaknesses\"] OR [Abstract: \"security flaw\"] OR [Abstract: \"security flaws\"]] AND [E-Publication Date: (01/01/2020"
+  - generic: TO
+  - text: 12/31/2026)]
+  - generic: Edit search (Premium feature)
+  - button "Click here to edit your search":
+    - generic: 
+    - text: Edit Search
+  - generic: Save search (Premium feature)
+  - button "Click here to save your search":
+    - generic: 
+    - text: Save Search
+  - generic: RSS feed (Premium feature)
+  - generic: 
+  - text: Searched The ACM Full-Text Collection (868,253 records)|
+  - generic: Expand search (Premium feature)
+  - link "Expand your search to The ACM Guide to Computing Literature (4,133,262 records)":
+    - /url: "#"
+  - list:
+    - heading "Results results" [level=3]:
+      - link "Results results":
+        - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&pageSize=20&startPage=0&content=standard&target=default&sortBy=
+        - text: Results
+    - link "Videos results":
+      - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&pageSize=20&startPage=0&content=media&target=media-search&sortBy=
+      - text: Videos
+    - text:       
+    - link "Software results":
+      - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&pageSize=20&startPage=0&content=software&target=software-search&sortBy=
+      - text: Software
+  - generic: Showing 361 - 372
+  - text: of372 Results
+  - button "Filters":
+    - generic: 
+    - text: Filters
+  - generic: "1"
+  - 'button "Sort by: Recency"':
+    - generic: "Sort by:"
+    - generic: Recency
+    - generic: 
+  - list:
+    - generic: research-article
+    - generic: September 2024
+    - img "Published By ACM"
+    - link "Artifacts Available / v1.1":
+      - /url: https://www.acm.org/publications/policies/artifact-review-and-badging-current#available
+      - img "Artifacts Available / v1.1"
+    - heading "An Empirical Study of Static Analysis Tools for Secure Code Review" [level=4]:
+      - link "An Empirical Study of Static Analysis Tools for Secure Code Review":
+        - /url: /doi/10.1145/3650212.3680313
+    - list "View other 4 authors":
+      - button "View other 4 authors": + 4
+    - 'link "ISSTA 2024: Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis"':
+      - /url: /doi/proceedings/10.1145/3650212
+    - generic: •Pages 691–703
+    - link "•https://doi.org/10.1145/3650212.3680313":
+      - /url: https://doi.org/10.1145/3650212.3680313
+    - paragraph:
+      - text: Early identification of security issues in software development is vital to minimize their unanticipated impacts. Code review is a widely used manual analysis
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "56"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3650212.3680313
+        - generic: 
+    - generic: abstract
+    - generic: February 2020
+    - img "Published By ACM"
+    - heading "Analyzing Data Consistency in Smart Home Applications" [level=4]:
+      - link "Analyzing Data Consistency in Smart Home Applications":
+        - /url: /doi/10.1145/3328778.3372708
+    - list "View other 1 authors":
+      - link "Lanqin Wang":
+        - /url: /profile/99659506862
+        - text: Lanqin Wang
+      - text: ","
+      - button "View other 1 authors": + 1
+    - 'link "SIGCSE ''20: Proceedings of the 51st ACM Technical Symposium on Computer Science Education"':
+      - /url: /doi/proceedings/10.1145/3328778
+    - generic: •Page 1424
+    - link "•https://doi.org/10.1145/3328778.3372708":
+      - /url: https://doi.org/10.1145/3328778.3372708
+    - paragraph:
+      - text: Smart Home applications are a quickly growing segment of the Internet of Things (IoT) domain. Many companies offer cloud platforms that enable developers
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "0"
+          - generic: Citation
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+    - generic: short-paper
+    - generic: October 2020
+    - img "Published By ACM"
+    - heading "Detection and mitigation of JIT-induced side channels" [level=4]:
+      - link "Detection and mitigation of JIT-induced side channels":
+        - /url: /doi/10.1145/3377812.3382174
+    - list "authors":
+      - link "Tegan Brennan":
+        - /url: /profile/99659187341
+        - text: Tegan Brennan
+    - 'link "ICSE ''20: Proceedings of the ACM/IEEE 42nd International Conference on Software Engineering: Companion Proceedings"':
+      - /url: /doi/proceedings/10.1145/3377812
+    - generic: •Pages 143–145
+    - link "•https://doi.org/10.1145/3377812.3382174":
+      - /url: https://doi.org/10.1145/3377812.3382174
+    - paragraph:
+      - text: Cyber-attacks stealing confidential information are becoming increasingly frequent and devastating as modern software systems store and
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "0"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3377812.3382174
+        - generic: 
+    - generic: research-article
+    - generic: December 2021
+    - img "Published By ACM"
+    - heading "A secure insulin infusion system using verification monitors" [level=4]:
+      - link "A secure insulin infusion system using verification monitors":
+        - /url: /doi/10.1145/3487212.3487342
+    - list "View other 2 authors":
+      - link "Abhinandan panda":
+        - /url: /profile/99659697629
+        - text: Abhinandan panda
+      - text: ","
+      - button "View other 2 authors": + 2
+    - 'link "MEMOCODE ''21: Proceedings of the 19th ACM-IEEE International Conference on Formal Methods and Models for System Design"':
+      - /url: /doi/proceedings/10.1145/3487212
+    - generic: •Pages 56–65
+    - link "•https://doi.org/10.1145/3487212.3487342":
+      - /url: https://doi.org/10.1145/3487212.3487342
+    - paragraph:
+      - text: Wearable and implantable medical devices are being increasingly deployed for diagnosis, monitoring, and to provide therapy for critical medical
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "5"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3487212.3487342
+        - generic: 
+    - generic: research-article
+    - generic: October 2024
+    - img "Published By ACM"
+    - 'heading "Barriers to Using Static Application Security Testing (SAST) Tools: A Literature Review" [level=4]':
+      - 'link "Barriers to Using Static Application Security Testing (SAST) Tools: A Literature Review"':
+        - /url: /doi/10.1145/3691621.3694947
+    - list "View other 3 authors":
+      - button "View other 3 authors": + 3
+    - 'link "ASEW ''24: Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering Workshops"':
+      - /url: /doi/proceedings/10.1145/3691621
+    - generic: •Pages 161–166
+    - link "•https://doi.org/10.1145/3691621.3694947":
+      - /url: https://doi.org/10.1145/3691621.3694947
+    - paragraph:
+      - text: Developers face a challenging problem with no clear solution. Modern software breaches can wreak havoc on businesses and individuals alike. With code
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "17"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3691621.3694947
+        - generic: 
+    - generic: research-article
+    - generic: June 2025
+    - img "Published By ACM"
+    - link "Artifacts Evaluated & Functional / v1.1":
+      - /url: https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional
+      - img "Artifacts Evaluated & Functional / v1.1"
+    - link "Artifacts Available / v1.1":
+      - /url: https://www.acm.org/publications/policies/artifact-review-and-badging-current#available
+      - img "Artifacts Available / v1.1"
+    - 'heading "Finding 709 Defects in 258 Projects: An Experience Report on Applying CodeQL to Open-Source Embedded Software (Experience Paper)" [level=4]':
+      - 'link "Finding 709 Defects in 258 Projects: An Experience Report on Applying CodeQL to Open-Source Embedded Software (Experience Paper)"':
+        - /url: /doi/10.1145/3728923
+    - list "View other 4 authors":
+      - link "Mingjie Shen":
+        - /url: /profile/99660926715
+        - text: Mingjie Shen
+      - text: ","
+      - button "View other 4 authors": + 4
+    - link "Proceedings of the ACM on Software Engineering (PACMSE), Volume 2, Issue ISSTA":
+      - /url: /toc/pacmse/2025/2/ISSTA
+    - generic: "•Article No.: ISSTA048, Pages 1077–1100"
+    - link "•https://doi.org/10.1145/3728923":
+      - /url: https://doi.org/10.1145/3728923
+    - paragraph:
+      - text: Embedded software is deployed in billions of devices worldwide, including in safety-sensitive systems like medical devices and autonomous vehicles. Defects in
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "2"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3728923
+        - generic: 
+    - generic: research-article
+    - generic: November 2023
+    - img "Published By ACM"
+    - heading "Comparison and Evaluation on Static Application Security Testing (SAST) Tools for Java" [level=4]:
+      - link "Comparison and Evaluation on Static Application Security Testing (SAST) Tools for Java":
+        - /url: /doi/10.1145/3611643.3616262
+    - list "View other 7 authors":
+      - link "Kaixuan Li":
+        - /url: /profile/99660365971
+        - text: Kaixuan Li
+      - text: ","
+      - button "View other 7 authors": + 7
+    - 'link "ESEC/FSE 2023: Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering"':
+      - /url: /doi/proceedings/10.1145/3611643
+    - generic: •Pages 921–933
+    - link "•https://doi.org/10.1145/3611643.3616262":
+      - /url: https://doi.org/10.1145/3611643.3616262
+    - paragraph:
+      - text: Static application security testing (SAST) takes a significant role in the software development life cycle (SDLC). However, it is challenging to
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "54"
+          - generic: Citation
+          - text: 
+      - list:
+        - generic: 
+        - generic: "1"
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3611643.3616262
+        - generic: 
+    - generic: research-article
+    - generic: December 2024
+    - img "Published By ACM"
+    - link "Artifacts Available / v1.1":
+      - /url: https://www.acm.org/publications/policies/artifact-review-and-badging-current#available
+      - img "Artifacts Available / v1.1"
+    - 'heading "Rust for Embedded Systems: Current State and Open Problems" [level=4]':
+      - 'link "Rust for Embedded Systems: Current State and Open Problems"':
+        - /url: /doi/10.1145/3658644.3690275
+    - list "View other 4 authors":
+      - link "Ayushi Sharma":
+        - /url: /profile/99661240319
+        - text: Ayushi Sharma
+      - text: ","
+      - button "View other 4 authors": + 4
+    - 'link "CCS ''24: Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security"':
+      - /url: /doi/proceedings/10.1145/3658644
+    - generic: •Pages 2296–2310
+    - link "•https://doi.org/10.1145/3658644.3690275":
+      - /url: https://doi.org/10.1145/3658644.3690275
+    - paragraph:
+      - text: Embedded software is used in safety-critical systems such as medical devices and autonomous vehicles, where software defects, including security
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "35"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3658644.3690275
+        - generic: 
+    - generic: research-article
+    - generic: October 2021
+    - img "Published By ACM"
+    - heading "An Empirical Study of Rule-Based and Learning-Based Approaches for Static Application Security Testing" [level=4]:
+      - link "An Empirical Study of Rule-Based and Learning-Based Approaches for Static Application Security Testing":
+        - /url: /doi/10.1145/3475716.3475781
+    - list "View other 3 authors":
+      - link "Roland Croft":
+        - /url: /profile/99659580461
+        - text: Roland Croft
+      - text: ","
+      - button "View other 3 authors": + 3
+    - 'link "ESEM ''21: Proceedings of the 15th ACM / IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)"':
+      - /url: /doi/proceedings/10.1145/3475716
+    - generic: "•Article No.: 8, Pages 1–12"
+    - link "•https://doi.org/10.1145/3475716.3475781":
+      - /url: https://doi.org/10.1145/3475716.3475781
+    - paragraph:
+      - text: "Background: Static Application Security Testing (SAST) tools purport to assist developers in detecting security issues in source code. These tools typically"
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "61"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3475716.3475781
+        - generic: 
+    - generic: research-article
+    - generic: September 2026
+    - img "Published By ACM"
+    - 'heading "SAGA: Detecting Business Logic Flaws by Aligning Documentation and Codebase" [level=4]':
+      - 'link "SAGA: Detecting Business Logic Flaws by Aligning Documentation and Codebase"':
+        - /url: /doi/10.1145/3813822.3813855
+    - list "View other 3 authors":
+      - link "Xiarun Chen":
+        - /url: /profile/99662075282
+        - text: Xiarun Chen
+      - text: ","
+      - button "View other 3 authors": + 3
+    - 'link "CIBDA ''26: Proceedings of the 2026 7th International Conference on Computer Information and Big Data Applications"':
+      - /url: /doi/proceedings/10.1145/3813822
+    - generic: •Pages 205–212
+    - link "•https://doi.org/10.1145/3813822.3813855":
+      - /url: https://doi.org/10.1145/3813822.3813855
+    - paragraph:
+      - text: As software architectures shift toward microservices and frontend-backend decoupling, traditional automated auditing tools suffer from a critical blind
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "0"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3813822.3813855
+        - generic: 
+    - generic: research-article
+    - generic: August 2021
+    - img "Published By ACM"
+    - heading "IDE support for cloud-based static analyses" [level=4]:
+      - link "IDE support for cloud-based static analyses":
+        - /url: /doi/10.1145/3468264.3468535
+    - list "View other 3 authors":
+      - link "Linghui Luo":
+        - /url: /profile/99659501959
+        - text: Linghui Luo
+      - text: ","
+      - button "View other 3 authors": + 3
+    - 'link "ESEC/FSE 2021: Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering"':
+      - /url: /doi/proceedings/10.1145/3468264
+    - generic: •Pages 1178–1189
+    - link "•https://doi.org/10.1145/3468264.3468535":
+      - /url: https://doi.org/10.1145/3468264.3468535
+    - paragraph:
+      - text: Integrating static analyses into continuous integration (CI) or continuous delivery (CD) has become the best practice for assuring code quality and security. Static
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "8"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3468264.3468535
+        - generic: 
+    - generic: research-article
+    - generic: December 2025
+    - img "Published By ACM"
+    - 'heading "Curricular Integration of DevSecOps: A Real-World Pipeline Approach to Secure Software Engineering Education" [level=4]':
+      - 'link "Curricular Integration of DevSecOps: A Real-World Pipeline Approach to Secure Software Engineering Education"':
+        - /url: /doi/10.1145/3769694.3771132
+    - list "View other 2 authors":
+      - link "Akshay Mittal":
+        - /url: /profile/99661791037
+        - text: Akshay Mittal
+      - text: ","
+      - button "View other 2 authors": + 2
+    - 'link "SIGCITE ''25: Proceedings of the 26th ACM Annual Conference on Cybersecurity & Information Technology Education"':
+      - /url: /doi/proceedings/10.1145/3769694
+    - generic: •Pages 168–173
+    - link "•https://doi.org/10.1145/3769694.3771132":
+      - /url: https://doi.org/10.1145/3769694.3771132
+    - paragraph:
+      - text: In addition to immediate course-level outcomes, this work also motivates the need for sustained integration of DevSecOps practices into
+      - button "… (More)": … (More) 
+    - list:
+      - generic "To view additional metrics, you must have Premium access.":
+        - list:
+          - generic: 
+          - generic: "2"
+          - generic: Citation
+          - text: 
+      - text:  
+    - generic: Loading ...
+    - list:
+      - button "Export Citation":
+        - generic: 
+      - generic "To save to binder, you must have Premium access.":
+        - button "Save to Binder":
+          - generic: 
+      - link "View online with eReader":
+        - /url: /doi/epdf/10.1145/3769694.3771132
+        - generic: 
+  - navigation "Pagination":
+    - link "Previous Page":
+      - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&startPage=17&pageSize=20
+      - text: 
+    - list:
+      - link "Go to page 16":
+        - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&startPage=15&pageSize=20
+        - text: "16"
+      - link "Go to page 17":
+        - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&startPage=16&pageSize=20
+        - text: "17"
+      - link "Go to page 18":
+        - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&startPage=17&pageSize=20
+        - text: "18"
+      - link "Current page, page 19":
+        - /url: https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&field1=Abstract&text1=%28%22static+analysis%22+OR+%22static+code+analysis%22+OR+%22static+program+analysis%22+OR+%22static+analyzer%22+OR+%22static+analyzers%22+OR+%22static+analysis+tools%22+OR+%22SAST%22%29+AND+%28%22vulnerability%22+OR+%22vulnerabilities%22+OR+%22vulnerability+detection%22+OR+%22software+security%22+OR+%22security+weakness%22+OR+%22security+weaknesses%22+OR+%22security+flaw%22+OR+%22security+flaws%22%29&AfterMonth=1&AfterYear=2020&BeforeMonth=12&BeforeYear=2026&startPage=18&pageSize=20
+        - text: "19"
+  - dialog:
+    - link "back":
+      - /url: "#"
+      - generic: 
+      - text: back
+- generic:     
+- generic: 
+- generic:   
+- contentinfo:
+  - heading "Footer" [level=2]
+  - heading "Categories" [level=3]
+  - list:
+    - link "Journals":
+      - /url: /journals
+    - link "Magazines":
+      - /url: /magazines
+    - link "Books":
+      - /url: /acmbooks
+    - link "Proceedings":
+      - /url: /proceedings
+    - link "SIGs":
+      - /url: /sigs
+    - link "Conferences":
+      - /url: /conferences
+    - link "Collections":
+      - /url: /collections
+    - link "People":
+      - /url: /people
+  - heading "About" [level=3]
+  - list:
+    - link "About ACM Digital Library":
+      - /url: /about
+    - link "ACM Digital Library Board":
+      - /url: /about/dlboard
+    - link "Author Guidelines":
+      - /url: https://www.acm.org/publications/authors/information-for-authors
+    - link "All Holdings within the ACM Digital Library":
+      - /url: /about/content#sec2
+    - link "ACM Computing Classification System":
+      - /url: /ccs
+    - link "Accessibility Statement":
+      - /url: /about/accessibility
+  - heading "Join" [level=3]
+  - list:
+    - link "Join ACM":
+      - /url: https://www.acm.org/membership/join
+    - link "Join SIGs":
+      - /url: https://www.acm.org/special-interest-groups/join
+    - link "Subscribe to Publications":
+      - /url: https://www.acm.org/publications/subscribe
+    - link "Institutions and Libraries":
+      - /url: https://libraries.acm.org/
+  - heading "Connect" [level=3]
+  - list:
+    - link "Contact us via email":
+      - /url: mailto:dl-team@hq.acm.org
+      - generic: 
+      - text: Contact us via email
+    - link "ACM on Facebook":
+      - /url: https://www.facebook.com/AssociationForComputingMachinery/
+      - generic: 
+      - text: ACM on Facebook
+    - link "ACM DL on X":
+      - /url: https://x.com/acmdl
+      - generic: 
+      - text: ACM DL on X
+    - link "ACM on Linkedin":
+      - /url: https://www.linkedin.com/company/association-for-computing-machinery/
+      - generic: 
+      - text: ACM on Linkedin
+    - generic: 
+    - text: Send Feedback
+    - generic: 
+    - text: Submit a Bug Report
+  - generic: The ACM Digital Library is published by the Association for Computing Machinery. Copyright © 2026 ACM, Inc.
+  - list:
+    - link "Terms of Usage":
+      - /url: https://libraries.acm.org/digital-library/policies#anchor3
+    - link "Privacy Policy":
+      - /url: https://www.acm.org/about-acm/privacy-policy
+    - link "Code of Ethics":
+      - /url: https://www.acm.org/code-of-ethics
+  - link "ACM Digital Library home":
+    - /url: /
+    - img "ACM Digital Library home"
+  - link "ACM - Association for Computing Machinery":
+    - /url: https://www.acm.org
+    - img "ACM - Association for Computing Machinery"
+- region "notification"
+- text:      
+- iframe
+- button "Feedback": Feedback
