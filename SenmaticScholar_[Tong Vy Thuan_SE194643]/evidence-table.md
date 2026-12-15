@@ -1,6 +1,6 @@
 # Evidence Table
 
-56 bài có quyết định **INCLUDE** trong [CSV vòng 2](search-data/03_final_included.csv). Kết quả dùng số trang của PDF đã đọc. Link DOI trỏ tới bản công bố. Bài CEUR có link toàn văn. Gần RQ chép theo cột near_rq của CSV.
+56 bài có quyết định **INCLUDE** trong [CSV vòng 2](03_final_included.csv). Kết quả dùng số trang của PDF đã đọc. Link DOI trỏ tới bản công bố. Bài CEUR có link toàn văn. Gần RQ chép theo cột near_rq của CSV.
 
 **N/A** là thông tin chưa xác minh được từ paper. Cột Dataset ghi dữ liệu dùng để đánh giá và nêu rõ phần kiểm thử khi bài có tách train/test. Cột Hạn chế ghi các giới hạn do chính tác giả nêu trong phần Threats to Validity, Limitations hoặc thảo luận. Khi chưa tìm thấy, ghi N/A. **không so** ghi khi đã đọc và xác nhận bài không có nhóm so sánh. Cột Tin cậy phục vụ đánh giá bằng chứng khi tổng hợp.
 
@@ -69,4 +69,4 @@ Mức tin cậy dùng bốn câu hỏi của hướng dẫn. Q1 — Bài có nê
 
 - **R0204 · I C O.** So sánh trực tiếp Flawfinder và Cppcheck. Đơn vị phân loại là tệp trên OpenSSL, Wireshark, Linux và Juliet. Bảng 2, trang PDF 6, báo precision, recall và MCC. [Bài ESEM 2021](https://doi.org/10.1145/3475716.3475781)
 
-[Khoảng trống nghiên cứu](research-gap.md)
+[Bản lưu phân tích khoảng trống](https://github.com/nhutruong47/SWT301/blob/ebd0130527be264acf76f8647cc8ca20ed7ddacb/SenmaticScholar_%5BTong%20Vy%20Thuan_SE194643%5D/gap-analysis.md) · [Bản lưu phát biểu khoảng trống](https://github.com/nhutruong47/SWT301/blob/ebd0130527be264acf76f8647cc8ca20ed7ddacb/SenmaticScholar_%5BTong%20Vy%20Thuan_SE194643%5D/gap-statement.md)
