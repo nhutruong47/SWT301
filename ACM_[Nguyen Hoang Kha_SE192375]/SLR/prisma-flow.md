@@ -26,4 +26,4 @@ Nguyễn Hoàng Kha · SE192375 · ACM Digital Library · SP27-W3-07
 
 ## Tổng hợp
 
-645 hồ sơ vào vòng 1. 207 hồ sơ vào vòng 2, gồm 87 INCLUDE, 43 EXCLUDE và 77 đang mở. Tập INCLUDE gồm 58 bài ACM DL và 29 bài snowball. [Sơ đồ PDF](prisma-flow.pdf) · [Toàn bộ bản ghi](01_all_records.csv) · [Vòng 1](02_after_screening_v1.csv) · [Tập INCLUDE](03_final_included.csv) · [Nhật ký rà 79 hồ sơ](search-data/screening-followup-79.csv)
+645 hồ sơ vào vòng 1. 207 hồ sơ vào vòng 2, gồm 87 INCLUDE, 43 EXCLUDE và 77 đang mở. Tập INCLUDE gồm 58 bài ACM DL và 29 bài snowball. [Sơ đồ PDF](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/ACM_%5BNguyen%20Hoang%20Kha_SE192375%5D/SLR/prisma-flow.pdf) · [Toàn bộ bản ghi](01_all_records.csv) · [Vòng 1](02_after_screening_v1.csv) · [Tập INCLUDE](03_final_included.csv) · [Nhật ký rà 79 hồ sơ](https://github.com/nhutruong47/SWT301/blob/919047190fa43d8781dce9016d2b670bf5796026/ACM_%5BNguyen%20Hoang%20Kha_SE192375%5D/SLR/search-data/screening-followup-79.csv)
