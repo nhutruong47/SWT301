@@ -1,5 +1,7 @@
 # Evidence Table cá nhân
 
+**Họ tên:** Trương Thái Như · **MSSV:** SE180082
+
 **Phạm vi:** 16 bài có `v2_decision = INCLUDE` trong [03_final_included.csv](03_final_included.csv): 13 bài từ OpenAlex và 3 bài từ Snowball P07. Đây là bản trích xuất từ tập INCLUDE hiện tại, **chưa kiểm chéo độc lập** và chưa phải tập cuối của PRISMA. Mã E giữ nguyên theo [bản đồ bằng chứng](rq-evidence-map.md); `tr.` là số trang của bản PDF dùng đối chiếu, không phải số trang in của ấn phẩm.
 
 | Paper | Tool/LLM | Dataset thực nghiệm | Metric | Đối chứng | Kết quả có thể đối chiếu | Code | Hạn chế tác giả nêu | Gần RQ (`near_rq`) | Tin cậy |
