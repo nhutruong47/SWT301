@@ -9,7 +9,7 @@ Phạm vi: 16 INCLUDE trong [03_final_included.csv](03_final_included.csv), gồ
 | E03 | search | MultiGLICE: Combining Graph Neural Networks and Program Slicing for Multiclass Software Vulnerability Detection | Bảng 5, 10 · 13, 16 | Kết quả nhị phân trên FUNDED và micro/weighted F1 đa lớp; Bảng 5 và 10. Bằng chứng bổ trợ về đánh giá SAST; không đo phân bố CWE trong nhóm 0 cảnh báo của Flawfinder trên mẫu Big-Vul này. | [DOI](https://doi.org/10.3390/computers14030098) |
 | E04 | search | CVDF: A Static Vulnerability Detection Framework for C/C++ Based on Bi-LSTM Neural Network | Bảng 2–6 · 16, 18–20 | Kết quả nhận diện trên các tập thử và hiệu năng so sánh công cụ; Bảng 3–6. Cùng công cụ, có kết quả theo loại lỗ hổng; khác dữ liệu và tiêu chí đo, không có phân bố hàm 0 cảnh báo trên Big-Vul. | [DOI](https://doi.org/10.3837/tiis.2026.05.016) |
 | E05 | search | Understanding the Effectiveness of Large Language Models in Detecting Security Vulnerabilities | Hình 3–4; Bảng VIII–IX · 8–10 | Accuracy, F1 và kết quả theo CWE; Hình 3–4, Bảng VIII–IX. Bằng chứng bổ trợ về đánh giá SAST; không đo phân bố CWE trong nhóm 0 cảnh báo của Flawfinder trên mẫu Big-Vul này. | [DOI](https://doi.org/10.1109/icst62969.2025.10988968) |
-| E06 | search | TCD: Statically Detecting Type Confusion Errors in C++ Programs | Bảng IV–VI · 8 | Số lỗi phát hiện và cảnh báo sai; 5 lỗi mới, FPR 28,2% theo bài; Bảng IV–VI. Bằng chứng bổ trợ về đánh giá SAST; không đo phân bố CWE trong nhóm 0 cảnh báo của Flawfinder trên mẫu Big-Vul này. | [DOI](https://doi.org/10.1109/issre.2019.00037) |
+| E06 | search | TCD: Statically Detecting Type Confusion Errors in C++ Programs | Bảng IV–VI · 8 | Số lỗi phát hiện và cảnh báo sai; 5 lỗi phân biệt (4 lỗi mới, 1 lỗi đã biết); 11/39 cảnh báo sai (28,2%). Bảng III–VI, PDF tr. 8. Bằng chứng bổ trợ về đánh giá SAST; không đo phân bố CWE trong nhóm 0 cảnh báo của Flawfinder trên mẫu Big-Vul này. | [DOI](https://doi.org/10.1109/issre.2019.00037) |
 | E07 | search | An Empirical Study of Static Analysis Tools for Secure Code Review | Hình 3; Bảng 5–6 · 6–8 | Tỷ lệ commit được cảnh báo, cảnh báo tại phần mã liên quan và hiệu quả ưu tiên review; Hình 3, Bảng 5–6. Bảng 5 tách nhóm CWE và hai mức nhận cảnh báo ở cấp hàm trong commit. Gần RQ nhất về cảnh báo cấp hàm và nhóm CWE; nghiên cứu dùng commit gây lỗ hổng, không dùng mẫu 100 hàm Big-Vul. | [DOI](https://doi.org/10.1145/3650212.3680313) |
 | E08 | search | LLM-based Vulnerability Detection at Project Scale: An Empirical Study | Bảng IV, VII · 7, 11 | Recall trên bộ có nhãn và cảnh báo/FDR trên dự án thực; Bảng IV và VII. Bằng chứng bổ trợ về đánh giá SAST; không đo phân bố CWE trong nhóm 0 cảnh báo của Flawfinder trên mẫu Big-Vul này. | [DOI](https://doi.org/10.1109/tse.2026.3742453) |
 | E09 | search | TACSan: Enhancing Vulnerability Detection with Graph Neural Network | Bảng 4–5 · 16–17 | Accuracy và F1 trên tập thử; accuracy TACSan 97,94% ở CWE-191 theo Bảng 4. Bằng chứng bổ trợ về đánh giá SAST; không đo phân bố CWE trong nhóm 0 cảnh báo của Flawfinder trên mẫu Big-Vul này. | [DOI](https://doi.org/10.3390/electronics13193813) |
@@ -26,3 +26,31 @@ Phạm vi: 16 INCLUDE trong [03_final_included.csv](03_final_included.csv), gồ
 E01 và E07 đo cảnh báo theo hàm; E07 còn phân nhóm theo CWE nhưng dùng commit gây lỗ hổng, không phải cùng mẫu 100 hàm Big-Vul. E14 theo dõi cảnh báo trên dự án C++ mà không có nhãn độc lập cho mọi cảnh báo. E19 đối chiếu bốn SAST với kiểm tra thủ công trên phần mềm hàng hải, khác dữ liệu và đơn vị phân tích. Trong 16 bài của phễu cá nhân, chưa thấy phép so tỷ lệ CWE giữa tập hàm Flawfinder không báo và toàn bộ cùng một mẫu Big-Vul cố định. Nhận định này không bao quát các bài chưa chốt.
 
 **Phần việc dự kiến:** cố định danh sách 100 hàm Big-Vul có nhãn CWE, quy tắc nhóm CWE và cấu hình Flawfinder trước khi chạy; tách lỗi chạy khỏi nhóm 0 cảnh báo; báo mẫu số và chênh lệch theo điểm phần trăm. Chưa chạy phép đo hoặc xác nhận kết quả.
+
+## Ma trận P/I/C/O cá nhân
+
+Các dấu dưới đây lấy từ `near_rq` của 16 bài INCLUDE; ✓ là có bằng chứng gần với yếu tố của RQ, không có nghĩa bài đã dùng đúng thiết kế đề xuất.
+
+| Mã | P: dữ liệu C/C++ | I: dùng Flawfinder | C: mốc toàn mẫu | O: cảnh báo cấp hàm gần RQ | Gần RQ |
+|---|:---:|:---:|:---:|:---:|---:|
+| E01 | ✓ | ✓ | — | ✓ | 3/4 |
+| E02 | ✓ | — | — | — | 1/4 |
+| E03 | ✓ | — | — | — | 1/4 |
+| E04 | ✓ | ✓ | — | — | 2/4 |
+| E05 | ✓ | — | — | — | 1/4 |
+| E06 | ✓ | — | — | — | 1/4 |
+| E07 | ✓ | ✓ | — | ✓ | 3/4 |
+| E08 | ✓ | — | — | — | 1/4 |
+| E09 | ✓ | — | — | — | 1/4 |
+| E10 | ✓ | — | — | — | 1/4 |
+| E11 | ✓ | ✓ | — | — | 2/4 |
+| E12 | ✓ | — | — | — | 1/4 |
+| E13 | — | — | — | — | 0/4 |
+| E14 | ✓ | ✓ | — | — | 2/4 |
+| E16 | ✓ | ✓ | — | — | 2/4 |
+| E19 | ✓ | ✓ | — | — | 2/4 |
+| **Bài làm nền** | **15** | **7** | **0** | **2** | |
+
+**C chưa có trong 16 bài:** chưa thấy phân bố CWE của toàn bộ cùng tập hàm được dùng làm mốc cho tập Flawfinder không cảnh báo. **O có ít bằng chứng gần:** E01 và E07 đo cảnh báo ở cấp hàm, nhưng không trả lời phép so trên mẫu Big-Vul đề xuất.
+
+**Ứng viên kiểm phản chứng trong tập cá nhân hiện tại:** E01 và E07 (3/4, cả hai từ OpenAlex gốc). Ưu tiên kiểm lại cảnh báo cấp hàm, cách gộp CWE và mẫu số; chưa kết luận phản chứng. Chưa rà đầy đủ các preprint và hồ sơ UNSURE, nên đây không phải danh sách phản chứng hoàn chỉnh.

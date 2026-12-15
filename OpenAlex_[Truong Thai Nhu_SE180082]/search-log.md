@@ -38,3 +38,9 @@ Dùng lại **snapshot cạnh OpenAlex ngày 10/12/2026**, chỉ lấy các cạ
 | | | **Tổng** | 161 | 151 | 4 | **20** | **3** |
 
 Lướt tiêu đề và chỉ thêm ứng viên có tín hiệu về SAST, cảnh báo bảo mật hoặc lỗ hổng mã nguồn; chưa rõ C/C++ thì giữ để xem abstract. Bỏ tiêu đề rõ ngoài chủ đề hoặc đã có ở phễu chính (bốn dòng nguồn 4, 6, 59, 80). Sau khi thêm mới dùng title/abstract và metadata để sàng lọc V1; V2 dựa bằng chứng toàn văn đã có, giữ `UNSURE` nếu thiếu. Nhãn loại và lý do nằm trong 02/03; không loại chỉ vì một nguồn trả lỗi. Có **3 INCLUDE** với bằng chứng lần lượt tại E14 trong [Evidence Table](evidence-table.md) (lùi), E16 (lùi), E19 (tiến). E14 và E16 dùng chương luận án tác giả tương ứng, không phải PDF bài nhà xuất bản.
+
+## Kiểm chéo cá nhân
+
+Đã tạo [phiếu vòng 1 không lộ quyết định cũ](crosscheck-r1-blind.csv): 34/171 hồ sơ (19,9%), gồm 30 từ phễu chính và 4 từ P07. Lấy mẫu ngẫu nhiên phân tầng không hoàn lại, seed ghi trong nhật ký cá nhân trên máy; mỗi tầng xếp theo `record_id` trước khi lấy mẫu. Phân tầng theo nguồn và nhãn V1 (INCLUDE/UNSURE hoặc EXCLUDE). Đây là **số được chọn**, không phải số đã kiểm. Chưa có người kiểm, số bất đồng hoặc tỷ lệ đồng thuận. Xem [hướng dẫn và phiếu kiểm chéo](crosscheck.md).
+
+Bản phiếu trên GitHub không sao chép tóm tắt nguồn. Người kiểm dùng bản cá nhân gửi riêng nếu cần tóm tắt, hoặc tra DOI/URL.
