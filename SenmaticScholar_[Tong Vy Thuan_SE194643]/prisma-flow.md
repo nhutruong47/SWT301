@@ -66,4 +66,4 @@ Các hồ sơ không truy xuất được toàn văn được đếm ở bước
 
 **Tổng INCLUDE là 48 + 8 = 56.** Toàn bộ 56 bài có PDF cục bộ. Loại khỏi tập tổng hợp 23 hồ sơ vì không truy xuất được toàn văn (12 tìm từ khóa và 11 snowball). Có 3 hồ sơ Unsure sau khi đọc toàn văn.
 
-[Sơ đồ PRISMA dạng ảnh](prisma-flow.png) · [Search Log](search-log.md) · [Lượt snowball từ R0204](search-data/snowball-R0204.csv) · [Vòng 1](search-data/02_after_screening_v1.csv) · [Vòng 2](search-data/03_final_included.csv)
+[Sơ đồ PRISMA dạng ảnh](https://github.com/nhutruong47/SWT301/blob/13e7d2c2f797f9681aebbf603da4fb7f189e72c8/tong-vy-thuan/SLR/prisma-flow.png) · [Search Log](search-log.md) · [Lượt snowball từ R0204](https://github.com/nhutruong47/SWT301/blob/13e7d2c2f797f9681aebbf603da4fb7f189e72c8/tong-vy-thuan/SLR/search-data/snowball-R0204.csv) · [Vòng 1](02_after_screening_v1.csv) · [Vòng 2](03_final_included.csv)
