@@ -69,4 +69,4 @@ Mức tin cậy dùng bốn câu hỏi của hướng dẫn. Q1 — Bài có nê
 
 - **R0204 · I C O.** So sánh trực tiếp Flawfinder và Cppcheck. Đơn vị phân loại là tệp trên OpenSSL, Wireshark, Linux và Juliet. Bảng 2, trang PDF 6, báo precision, recall và MCC. [Bài ESEM 2021](https://doi.org/10.1145/3475716.3475781)
 
-[Phân tích khoảng trống](gap-analysis.md) · [Phát biểu khoảng trống](gap-statement.md)
+[Bản lưu phân tích khoảng trống](https://github.com/nhutruong47/SWT301/blob/ebd0130527be264acf76f8647cc8ca20ed7ddacb/SenmaticScholar_%5BTong%20Vy%20Thuan_SE194643%5D/gap-analysis.md) · [Bản lưu phát biểu khoảng trống](https://github.com/nhutruong47/SWT301/blob/ebd0130527be264acf76f8647cc8ca20ed7ddacb/SenmaticScholar_%5BTong%20Vy%20Thuan_SE194643%5D/gap-statement.md)

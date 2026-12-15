@@ -44,9 +44,36 @@
 - R0269 → R0215 là nghiên cứu Rust cho hệ thống nhúng. Bản arXiv v2 ghi DOI của bản CCS 2024. [Bản arXiv v2](https://arxiv.org/html/2311.05063v2) · [CCS 2024](https://doi.org/10.1145/3658644.3690275)
 - R0020 và R0340 được giữ như hai báo cáo hội nghị đã công bố về cùng công cụ, một bài đầy đủ tại ASE và một bản demo tại ICSE Companion. R0004 và R0032 có tiêu đề và cách mô tả gần nhau, khác DOI, nhóm tác giả chỉ giao một phần, nên giữ cả hai để có thể xác minh thêm.
 
+### Tiêu chí chọn và loại bài
+
+Phạm vi là nghiên cứu về phát hiện lỗ hổng bảo mật trong mã nguồn C/C++ có sử dụng hoặc đánh giá phân tích tĩnh. Áp dụng bộ tiêu chí đã dùng trong hai vòng sàng lọc của hồ sơ Semantic Scholar. [PRISMA](prisma-flow.md)
+
+| Mã | Điều kiện | Bằng chứng dùng để quyết định |
+| --- | --- | --- |
+| IC-Y | Công bố từ năm **2020**. | Dùng năm công bố chính thức trên bài hoặc kỷ yếu. |
+| IC-L | Thân bài viết bằng **tiếng Anh**. | Kiểm tiêu đề và tóm tắt ở vòng 1, xác nhận ngôn ngữ thân bài ở vòng 2. |
+| IC-T | Bài đã đăng ở hội nghị hoặc tạp chí có phản biện. | Kiểm nơi công bố qua DOI hoặc hồ sơ nhà xuất bản. Có thể đọc bản tác giả nếu đối chiếu được với bản đã công bố. Preprint đứng riêng, blog và luận văn trượt tiêu chí. |
+| EC-O | Nhiệm vụ nằm ngoài phát hiện lỗ hổng mã nguồn. | Loại bài chỉ phát hiện mã độc, chỉ vá lỗi đã biết, chỉ đo hiệu năng hoặc chỉ chấm mức độ nghiêm trọng. Giữ để xét tiếp nếu bài có đánh giá riêng nhiệm vụ phát hiện lỗ hổng. |
+| IC-P | Đối tượng đánh giá là lỗ hổng bảo mật trong **mã nguồn C hoặc C++**. | Kiểm ngôn ngữ của dữ liệu thực nghiệm. Việc công cụ được viết bằng C/C++ hoặc chỉ nhận mã nhị phân, bytecode hay assembly chưa đáp ứng tiêu chí. |
+| IC-I | Phân tích tĩnh được dùng trong phương pháp hoặc là đối chứng có kết quả thực nghiệm. | Xác nhận vai trò của SAST, Flawfinder, Cppcheck hoặc phương pháp tĩnh tương đương. Đề cập công cụ trong tổng quan chưa đủ bằng chứng. |
+| IC-E | Có ít nhất một kết quả thực nghiệm định lượng trong **bảng hoặc hình** của toàn văn. | Ghi vị trí bảng hoặc hình và trang PDF. Số liệu chỉ xuất hiện trong tóm tắt hoặc văn xuôi chưa đủ để xác nhận IC-E. |
+| EC-S | Bản công bố dài **dưới 4 trang**. | Đếm trang bài báo theo bản đã xác minh và bỏ trang bìa do kho lưu trữ thêm. |
+| EC-N | Bài **không có đánh giá thực nghiệm**. | Xác nhận từ toàn văn. Bài tổng quan có dữ liệu đánh giá vẫn được xét theo nội dung. |
+| EC-D | Trùng bản ghi hoặc cùng nghiên cứu đã xác minh. | Đối chiếu DOI hoặc tiêu đề, tác giả và năm. Với bản hội nghị và bản tạp chí mở rộng cùng nghiên cứu, giữ bản có bằng chứng đầy đủ hơn và ghi ID được giữ. |
+| EC-A | Không truy xuất được toàn văn sau khi hoàn tất quy trình và hết mốc chờ. | Cần nhật ký theo DOI ghi các cách đã thử, ngày thử và tình trạng liên hệ. Hồ sơ này chưa gán EC-A cho bài nào. |
+
+#### Áp dụng theo vòng
+
+- **Bỏ trùng** trước vòng 1 bằng EC-D. Tính riêng số bỏ trùng trong PRISMA và giữ `record_id` của bản được chọn.
+- **Vòng 1** xét tiêu đề, tóm tắt và metadata theo thứ tự IC-Y → IC-L → IC-T → EC-O → IC-P → IC-I. Chuyển INCLUDE và Unsure sang bước tìm toàn văn. Thiếu tóm tắt hoặc thiếu căn cứ về phương pháp là lý do giữ Unsure khi chưa có tiêu chí loại đã xác minh.
+- **Vòng 2** đọc toàn văn, kiểm lại sáu tiêu chí trên, rồi xét IC-E → EC-S → EC-N. EXCLUDE ghi đúng một mã chính theo thứ tự. Unsure ghi tiêu chí chưa xác minh kèm dấu hỏi. INCLUDE để trống mã lý do.
+- **Thiếu toàn văn** được ghi ở bước truy xuất trong phễu PRISMA. Có 23 hồ sơ bị loại khỏi tập tổng hợp ở mốc chốt vì chưa lấy được toàn văn. Bảng vòng 2 giữ trạng thái truy xuất và quyết định tổng hợp cho từng hồ sơ.
+
+[CSV vòng 1](02_after_screening_v1.csv) · [CSV vòng 2](03_final_included.csv)
+
 ### Sàng lọc tiêu đề, tóm tắt và metadata
 
-- Dùng [bộ tiêu chí IC/EC](ie_criteria.md) đã dùng trong hồ sơ sàng lọc. Phạm vi là nghiên cứu công bố từ 2020, bằng tiếng Anh, phát hiện lỗ hổng mã nguồn C/C++ và sử dụng hoặc đánh giá phân tích tĩnh trong phương pháp hay đường cơ sở.
+- Dùng [bộ tiêu chí IC/EC](#tiêu-chí-chọn-và-loại-bài). Phạm vi là nghiên cứu công bố từ 2020, bằng tiếng Anh, phát hiện lỗ hổng mã nguồn C/C++ và sử dụng hoặc đánh giá phân tích tĩnh trong phương pháp hay đường cơ sở.
 - Thứ tự áp dụng là **IC-Y → IC-L → IC-T → EC-O → IC-P → IC-I**. Ghi một mã đầu tiên có bằng chứng đủ để loại. Khi chưa xác nhận được lỗi tiêu chí nào và còn thiếu căn cứ, ghi Unsure với mã có dấu hỏi. INCLUDE để trống v1_reason. IC-E, EC-S và EC-N dành cho vòng toàn văn.
 - Đối chiếu được 212 quyết định từ hồ sơ sàng lọc Semantic Scholar lưu trước đó bằng DOI và abstract giống nhau. Cột evidence_origin ghi nguồn của từng quyết định. Các hàng còn lại được rà theo dữ liệu hiện tại. Cả 306 bản có abstract trong CSV hiện tại.
 - Ở lần lọc đầu, phễu chính có **40 INCLUDE**, **189 EXCLUDE** và **77 Unsure**. Có **117 bản** trong hàng đợi đọc toàn văn ở mốc này.
@@ -140,5 +167,5 @@ Các mã chưa đủ thông tin gồm IC-T? = 24, EC-O? = 1, IC-P? = 35, IC-I? =
 
 ## Bước 9 · Evidence Table và khoảng trống nghiên cứu · 14/12/2026
 
-- Đối chiếu 56 mã INCLUDE trong CSV 03 với 56 dòng Evidence Table và đường dẫn PDF. Các giá trị chưa xác minh giữ ký hiệu N/A. Đối chiếu R0204, R0500, R0005, R0208, R0016 và R0478 với RQ về tập dữ liệu, công cụ, đơn vị phân loại và chỉ số. [Evidence Table](evidence-table.md) · [Phân tích khoảng trống](gap-analysis.md) · [Phát biểu khoảng trống](gap-statement.md)
+- Đối chiếu 56 mã INCLUDE trong CSV 03 với 56 dòng Evidence Table và đường dẫn PDF. Các giá trị chưa xác minh giữ ký hiệu N/A. Đối chiếu R0204, R0500, R0005, R0208, R0016 và R0478 với RQ về tập dữ liệu, công cụ, đơn vị phân loại và chỉ số. [Evidence Table](evidence-table.md)
 - Kiểm chéo độc lập vẫn chờ người đánh giá thứ hai. Có 61 hồ sơ trong mẫu kiểm chéo Vòng 1. Phạm vi kết luận là tập tài liệu thu được đến mốc rà soát, với truy vấn Semantic Scholar có trạng thái PARTIAL.
