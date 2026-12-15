@@ -1,6 +1,6 @@
 # Evidence Table
 
-**Student:** Lê Đức Đan  
+**Student:** Lê Đức Dần  
 **Student ID:** SE180750  
 **Course:** SWT301  
 **Database:** IEEE Xplore  
