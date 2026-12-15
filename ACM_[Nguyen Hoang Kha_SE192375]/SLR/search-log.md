@@ -98,6 +98,17 @@ RQ card SP27-W3-07 đã đối chiếu đúng đề tài. Danh mục 20 bài tr�
 
 ## Seed và snowballing
 
+| Lượt | Seed | Backward | Forward | Tổng lượt ghi nhận |
+| --- | --- | ---: | ---: | ---: |
+| Ban đầu | STT 37 · `ACM-000369` | 68 | 84 | 152 |
+| Bổ sung | STT 57 · `SB-0129` | 60 | 26 | 86 |
+| Bổ sung | STT 61 · `SB-0148` | 43 | 0 | 43 |
+| **Tổng** | | **171** | **110** | **281** |
+
+Backward đối chiếu danh mục tài liệu tham khảo trong PDF. Forward dùng Semantic Scholar cho seed 37 và OpenAlex cho seed 57, 61. Giá trị 0 của seed 61 là số lượt OpenAlex trả về tại thời điểm tra cứu.
+
+Sau khi gộp 29 lượt đã có, lặp hoặc khác phiên bản, còn 252 hồ sơ snowball vào V1, 70 hồ sơ vào V2 và 29 bài INCLUDE. [PRISMA](prisma-flow.md) · [Quyết định toàn văn snowball](search-data/snowball-fulltext.csv)
+
 Ngày 08/12, seed còn là ứng viên và chỉ có citation OpenAlex 111. Ngày 09/12, người dùng xác nhận cô chốt 47 INCLUDE để chuyển sang snowball; biên bản `../../snowball_20261209/protocol-amendment.md` ghi rõ phạm vi thay đổi, bảo toàn 145 hồ sơ gốc chưa chốt. Chọn seed ACM-000369 (I C O) đã INCLUDE vòng 2; Semantic Scholar Graph API ngày 09/12 trả 84 citations. Không dùng số OpenAlex thay cho điều kiện citation này.
 Quy tắc: 1 seed/người, INCLUDE vòng 2, ≥3 yếu tố, citation khoảng 10–200; ưu tiên SLR/danh mục References dài hoặc bài mới ba năm; phá hòa theo số yếu tố → khớp I và O → citation/năm → năm. Một lượt lùi và tiến, không đệ quy.
 
@@ -135,4 +146,4 @@ Tổng hiện có 87 bài INCLUDE. Còn 77 hồ sơ chưa chốt, gồm 42 hồ 
 
 ## Bố cục hồ sơ nộp
 
-Ba CSV ở cấp thư mục chính dùng chung `record_id` cho ACM và snowball. Danh sách đầu vào và V1 có 393 hồ sơ ACM cùng 252 hồ sơ snowball. Danh sách cuối có 58 bài ACM và 29 bài snowball. Cột `source` ghi hướng snowball. Ngày thu của hồ sơ snowball được để trống khi bản ghi gốc thiếu ngày. [Danh sách đầu vào](01_all_records.csv) · [Quyết định V1](02_after_screening_v1.csv) · [Tập INCLUDE](03_final_included.csv)
+Ba CSV trong `SLR/` dùng chung `record_id` cho ACM và snowball. Danh sách đầu vào và V1 có 393 hồ sơ ACM cùng 252 hồ sơ snowball. Danh sách cuối có 58 bài ACM và 29 bài snowball. Cột `source` ghi hướng snowball và cột `seed` ghi bài gốc. Ngày thu của hồ sơ snowball được để trống khi bản ghi gốc thiếu ngày. [Danh sách đầu vào](01_all_records.csv) · [Quyết định V1](02_after_screening_v1.csv) · [Tập INCLUDE](03_final_included.csv)
