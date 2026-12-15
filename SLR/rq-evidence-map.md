@@ -26,3 +26,31 @@ Phạm vi: 16 INCLUDE trong [03_final_included.csv](03_final_included.csv), gồ
 E01 và E07 đo cảnh báo theo hàm; E07 còn phân nhóm theo CWE nhưng dùng commit gây lỗ hổng, không phải cùng mẫu 100 hàm Big-Vul. E14 theo dõi cảnh báo trên dự án C++ mà không có nhãn độc lập cho mọi cảnh báo. E19 đối chiếu bốn SAST với kiểm tra thủ công trên phần mềm hàng hải, khác dữ liệu và đơn vị phân tích. Trong 16 bài của phễu cá nhân, chưa thấy phép so tỷ lệ CWE giữa tập hàm Flawfinder không báo và toàn bộ cùng một mẫu Big-Vul cố định. Nhận định này không bao quát các bài chưa chốt.
 
 **Phần việc dự kiến:** cố định danh sách 100 hàm Big-Vul có nhãn CWE, quy tắc nhóm CWE và cấu hình Flawfinder trước khi chạy; tách lỗi chạy khỏi nhóm 0 cảnh báo; báo mẫu số và chênh lệch theo điểm phần trăm. Chưa chạy phép đo hoặc xác nhận kết quả.
+
+## Ma trận P/I/C/O cá nhân
+
+Các dấu dưới đây lấy từ `near_rq` của 16 bài INCLUDE; ✓ là có bằng chứng gần với yếu tố của RQ, không có nghĩa bài đã dùng đúng thiết kế đề xuất.
+
+| Mã | P: dữ liệu C/C++ | I: dùng Flawfinder | C: mốc toàn mẫu | O: cảnh báo cấp hàm gần RQ | Gần RQ |
+|---|:---:|:---:|:---:|:---:|---:|
+| E01 | ✓ | ✓ | — | ✓ | 3/4 |
+| E02 | ✓ | — | — | — | 1/4 |
+| E03 | ✓ | — | — | — | 1/4 |
+| E04 | ✓ | ✓ | — | — | 2/4 |
+| E05 | ✓ | — | — | — | 1/4 |
+| E06 | ✓ | — | — | — | 1/4 |
+| E07 | ✓ | ✓ | — | ✓ | 3/4 |
+| E08 | ✓ | — | — | — | 1/4 |
+| E09 | ✓ | — | — | — | 1/4 |
+| E10 | ✓ | — | — | — | 1/4 |
+| E11 | ✓ | ✓ | — | — | 2/4 |
+| E12 | ✓ | — | — | — | 1/4 |
+| E13 | — | — | — | — | 0/4 |
+| E14 | ✓ | ✓ | — | — | 2/4 |
+| E16 | ✓ | ✓ | — | — | 2/4 |
+| E19 | ✓ | ✓ | — | — | 2/4 |
+| **Bài làm nền** | **15** | **7** | **0** | **2** | |
+
+**C chưa có trong 16 bài:** chưa thấy phân bố CWE của toàn bộ cùng tập hàm được dùng làm mốc cho tập Flawfinder không cảnh báo. **O có ít bằng chứng gần:** E01 và E07 đo cảnh báo ở cấp hàm, nhưng không trả lời phép so trên mẫu Big-Vul đề xuất.
+
+**Ứng viên kiểm phản chứng trong tập cá nhân hiện tại:** E01 và E07 (3/4, cả hai từ OpenAlex gốc). Ưu tiên kiểm lại cảnh báo cấp hàm, cách gộp CWE và mẫu số; chưa kết luận phản chứng. Chưa rà đầy đủ các preprint và hồ sơ UNSURE, nên đây không phải danh sách phản chứng hoàn chỉnh.
