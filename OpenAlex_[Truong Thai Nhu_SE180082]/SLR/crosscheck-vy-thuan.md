@@ -1,6 +1,6 @@
 # Rà soát chéo bài SLR của Vỹ Thuận
 
-**Trạng thái: bản rà soát có AI hỗ trợ, chờ người rà xác nhận và đối chiếu với Vỹ Thuận.** Không dùng bản này làm chứng nhận hai sinh viên đã kiểm chéo hoặc đã thống nhất kết quả.
+**Trạng thái: hai bên đã kiểm xong, theo xác nhận của Như.** Các bảng và số liệu dưới đây ghi lại lượt rà có AI hỗ trợ trước đó. Ngày kiểm, số nhãn trùng/khác và các chỉnh sửa mà hai sinh viên chốt chưa được cung cấp; không lấy số rà sơ bộ thay cho kết quả chốt.
 
 **Bản được rà:** [nhánh của Vỹ Thuận tại commit `94db789`](https://github.com/nhutruong47/SWT301/tree/94db7896daf4d28bfea13f16f7cd47313e8923dd/SenmaticScholar_%5BTong%20Vy%20Thuan_SE194643%5D), đúng nhánh trong ảnh. Đây là bài về **Accuracy cấp hàm của Flawfinder và Cppcheck trên 50 cặp trước/sau vá**, khác RQ phân bố CWE của người rà. Vòng 1 áp dụng IC/EC của **bài được rà** (mốc năm 2020), không dùng tiêu chí năm 2015 của bài Như.
 
@@ -51,4 +51,4 @@
 - Evidence Table có đúng 56 ID INCLUDE; 10 cột đều có nội dung. Có 56/56 ô Gần RQ, Tin cậy và Đối chứng; cột Kết quả có số thực ở hơn nửa số dòng. Điểm Tin cậy mới kiểm sự hiện diện, chưa chấm lại từng bài. Search Log ghi truy vấn Semantic Scholar và một lượt snowball từ R0204; truy vấn từ khóa được đánh dấu PARTIAL.
 - **RBL‑2 của Vỹ Thuận:** R0204 là bằng chứng cấp tệp, R0500 là bằng chứng cấp dòng. Chưa thấy hai bài này trả lời trực tiếp Accuracy cấp hàm theo cặp trước/sau vá. Không kết luận toàn bộ tài liệu không có phản chứng; chưa chạy lớp tìm bổ sung.
 - **RBL‑2 của người rà:** R0500 là ứng viên ngoài tập 16 bài cá nhân vì có Big‑Vul và Flawfinder, nhưng đo định vị dòng chứ không so tỷ lệ nhóm CWE giữa tập hàm không cảnh báo và toàn bộ mẫu. Nguồn phát hiện là bản rà bài Semantic Scholar của Vỹ Thuận. Không cộng bài này vào tập INCLUDE của người rà khi chưa qua IC/EC.
-- **Cần người thật hoàn tất:** Người rà kiểm lại kết quả vòng 1 và các ô trích xuất, thống nhất nội dung với Vỹ Thuận, rồi ghi người kiểm/ngày/kết quả đã xác nhận. Vỹ Thuận kiểm bài của người rà ở lượt riêng; biên bản này không thay cho lượt đó.
+- **Cần bổ sung vào hồ sơ:** ngày kiểm, số hồ sơ đã kiểm và số nhãn trùng/khác, các ô trích xuất đã đối chiếu hoặc chỉnh cùng kết quả thống nhất của từng lượt. Xem [biên bản bài của Như](crosscheck.md) cho lượt Vỹ Thuận kiểm.
