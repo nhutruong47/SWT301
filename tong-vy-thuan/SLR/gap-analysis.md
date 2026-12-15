@@ -1,4 +1,4 @@
-# Research Gap
+# Phân tích khoảng trống nghiên cứu
 
 **Câu hỏi nghiên cứu.** So sánh Classification Accuracy của Flawfinder và Cppcheck trên cùng 100 trường hợp hàm C/C++ từ Big-Vul. Mẫu gồm 50 cặp trước và sau sửa. Hàm trước sửa dùng nhãn `vul=1` của Big-Vul. Hàm sau sửa dùng `analysis_label=0` với `label_origin=derived_post_fix`. Nhãn 0 được suy ra từ trạng thái sau vá. Accuracy đo mức khớp với bộ nhãn dùng trong thí nghiệm.
 
@@ -15,4 +15,4 @@ Trong 56 bài INCLUDE được trích xuất, chưa tìm thấy nghiên cứu đ
 
 Phạm vi nhận định là tập 56 bài INCLUDE. Lượt tìm kiếm từ khóa có trạng thái PARTIAL do HTTP 429 và đã bỏ qua 193 lượt kết quả thiếu metadata ở bước thu thập. Đã loại khỏi tập tổng hợp 23 hồ sơ vì không truy xuất được toàn văn. Còn 3 hồ sơ Unsure đã đọc và mẫu kiểm chéo đang chờ người đánh giá thứ hai. [Search Log](search-log.md)
 
-[Evidence Table](evidence-table.md) · [PRISMA](prisma-flow.md)
+[Phát biểu khoảng trống](gap-statement.md) · [Evidence Table](evidence-table.md) · [PRISMA](prisma-flow.md)
