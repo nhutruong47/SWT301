@@ -4,6 +4,8 @@
 
 **Phạm vi:** 16 bài có `v2_decision = INCLUDE` trong [03_final_included.csv](03_final_included.csv): 13 bài từ OpenAlex và 3 bài từ Snowball P07. Đây là bản trích xuất từ tập INCLUDE hiện tại, **chưa kiểm chéo độc lập** và chưa phải tập cuối của PRISMA. Mã E giữ nguyên theo [bản đồ bằng chứng](rq-evidence-map.md); `tr.` là số trang của bản PDF dùng đối chiếu, không phải số trang in của ấn phẩm.
 
+**Xem tài liệu:** [Danh mục 16 bài và link đọc](papers/README.md).
+
 | Paper | Tool/LLM | Dataset thực nghiệm | Metric | Đối chứng | Kết quả có thể đối chiếu | Code | Hạn chế tác giả nêu | Gần RQ (`near_rq`) | Tin cậy |
 |---|---|---|---|---|---|---|---|---|---|
 | **E01.** An empirical study on the effectiveness of static C code analyzers for vulnerability detection — 2022, ISSTA. [DOI](https://doi.org/10.1145/3533767.3534380) | Flawfinder, Infer, Cppcheck, CodeChecker, CodeQL, CommSCA | Benchmark mã C: 27 chương trình, 192 CVE đã biết; có các mẫu từ Magma (tr. 9). | Tỷ lệ lỗ hổng phát hiện và tỷ lệ hàm bị cảnh báo theo bốn kịch bản ghép cảnh báo với vị trí/CWE. | Sáu bộ phân tích trên cùng benchmark; từng công cụ và tổ hợp. | Trong kịch bản **S2-2**, **CommSCA** bỏ sót **80%** của 192 lỗ hổng; đây không phải tỷ lệ bỏ sót của Flawfinder. §5.1, tr. 7; Hình 5, tr. 8. | [Gói tái lập Zenodo](https://doi.org/10.5281/zenodo.6515687), dẫn ở tr. 2. | §6, tr. 9: kết quả có thể không khái quát sang chương trình và analyzer ngoài benchmark. | **3/4 P, I, O** — có mã C cấp hàm, Flawfinder và phép đo cảnh báo; khác benchmark, không có mốc toàn mẫu theo CWE. | **Cao — 4/4** (✓✓✓✓); §4–6. |
