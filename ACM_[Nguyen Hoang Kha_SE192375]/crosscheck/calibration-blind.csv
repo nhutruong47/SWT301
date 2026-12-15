@@ -1,0 +1,4 @@
+﻿record_id,title,doi,source_pdf_url,pages_to_check,Tool/LLM,Dataset,Metric,Đối chứng,Kết quả,Code,Hạn chế,Gần RQ,Tin cậy,independent_reviewer,review_date
+ACM-000014,An empirical study on the effectiveness of static C code analyzers for vulnerability detection,10.1145/3533767.3534380,https://mediatum.ub.tum.de/doc/1659728/1659728.pdf,PDF pp.2-3 tools; p.3 Table 1; pp.6-7 metrics/configuration; p.8 Figures 5-6; p.9 limitations,,,,,,,,,,,
+ACM-000361,An Empirical Study of Static Analysis Tools for Secure Code Review,10.1145/3650212.3680313,https://arxiv.org/pdf/2407.12241,"PDF pp.1,3-7,11",,,,,,,,,,,
+ACM-000369,An Empirical Study of Rule-Based and Learning-Based Approaches for Static Application                      Security Testing,10.1145/3475716.3475781,https://rolandcroft.github.io/assets/publications/ESEM_21.pdf,"PDF pp.1,3-6,10",,,,,,,,,,,
