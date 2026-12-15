@@ -1,17 +1,119 @@
-# Kiểm chéo độc lập
+# Crosscheck Report
 
-| Phần việc | Mẫu | Trạng thái |
-| --- | --- | --- |
-| Chấm mù V1 | [79/393 hồ sơ ACM](crosscheck/round1-blind.csv), mẫu đã lập với seed `30220261208`. | Chờ người kiểm thứ hai. |
-| Hiệu chỉnh cách trích | [3 bài ACM-000014, ACM-000361 và ACM-000369](crosscheck/calibration-blind.csv). | Chờ người kiểm thứ hai điền bảng độc lập. |
-| Kiểm chéo Evidence Table | [Mẫu 17 bài](crosscheck/evidence-blind.csv) đã lấy từ 82 bài ở lượt trước. Khi chọn mẫu, ưu tiên ACM-000369, SB-0129, SB-0202 rồi lấy ngẫu nhiên 14 bài với seed `30220261214`. Ngưỡng 20% trên 87 bài hiện tại là 18 bài khi làm tròn lên. | Chờ nhóm bổ sung một bài vào mẫu và kiểm chéo. |
+## 1. General Information
 
-Gửi từng mẫu mù cho người kiểm. Với V1, dùng cùng [tiêu chí IC/EC](ie_criteria.md), ghi `INCLUDE`, `EXCLUDE` hoặc `Unsure`, lý do, người kiểm và ngày. Với trích xuất, ghi giá trị, đơn vị và Table/Figure hoặc trang nguồn vào mẫu. Giữ phần đánh giá đầu tiên riêng cho đến khi người kiểm nộp kết quả.
+| Item | Information |
+|---|---|
+| Original Extractor | Nguyen Hoang Kha |
+| Student ID | SE192375 |
+| Reviewer | Independent Reviewer |
+| Database | ACM Digital Library |
+| Total Papers | 87 |
+| Required Papers to Check | 18 |
+| Selected Papers | 17 |
+| Additional Paper Required | ACM-000014 |
+| Verified Full-text Papers | 3 |
+| Verification Status | In progress |
 
-Bảng Evidence hiện là bản trích xuất lần đầu. Sau khi có kết quả độc lập, đối chiếu ba bài hiệu chỉnh trước khi chốt cách trích và hoàn thiện các hàng còn thiếu. Tính tỷ lệ đồng thuận V1 theo số hồ sơ có cùng quyết định chia số hồ sơ cả hai đã chấm. Với Evidence Table, nếu hơn 10% số ô kiểm bị lệch, trích lại bảng theo cách ghi đã thống nhất.
+## 2. Sampling
 
-Đánh giá độ tin cậy dựa trên bốn câu về thiết kế và số lượt, tập dữ liệu và cỡ mẫu, đối chứng, và định nghĩa chỉ số cùng cách đo. Từ 3 đến 4 câu đạt là Cao, 2 là Vừa, 0 đến 1 là Thấp. Mức tạm dựa trên số câu có bằng chứng đã xác minh. Các ô `Chưa xác minh` vẫn cần đối chiếu với nguồn. Với ba câu có bằng chứng, bài đã đạt ngưỡng Cao và nhóm còn có thể xác nhận câu thứ tư. [Bảng đánh giá chất lượng](quality-appraisal.csv)
+The Evidence Table contains 87 papers.
 
-| Mã bài | Ô hoặc tiêu chí | Giá trị người 1 | Giá trị người 2 | Cách thống nhất | Người kiểm và ngày |
-| --- | --- | --- | --- | --- | --- |
-| Chờ kết quả độc lập | | | | | |
+The required crosscheck sample is:
+
+CEILING(87 × 20%) = 18 papers.
+
+The existing blind sample contains 17 papers. One additional paper, ACM-000014, should be added to meet the minimum 20% requirement.
+
+Priority papers with Near RQ >= 3/4:
+
+| Paper ID | Paper | Near RQ |
+|---|---|---|
+| ACM-000369 | An Empirical Study of Rule-Based and Learning-Based Approaches for Static Application Security Testing | I/C/O |
+| SB-0129 | Learning to Locate and Describe Vulnerabilities | P/I/C |
+| SB-0202 | LineVul: A Transformer-based Line-Level Vulnerability Prediction | P/C/O |
+
+## 3. Verified Crosscheck Results
+
+### 3.1 ACM-000369
+
+| Field | Original Value | Verified Value | Status |
+|---|---|---|---|
+| Paper | Roland Croft et al., 2021 | Matches full text | Match |
+| Tool | Flawfinder, Cppcheck, RATS | Matches | Match |
+| Dataset | OpenSSL, Wireshark, Linux, Juliet | Matches | Match |
+| Sample Size | 2258; 3731; 34961; 200159 | Matches Table 1 | Match |
+| Precision | OpenSSL: Flawfinder 0.455; Cppcheck 0.735 | Matches Table 2 | Match |
+| Recall | OpenSSL: Flawfinder 0.732; Cppcheck 0.703 | Matches Table 2 | Match |
+| Unit of Analysis | Function/warning | File-level | Discrepancy |
+
+Resolution:
+Change Unit of Analysis to "File-level classification / file-level warning aggregation".
+
+### 3.2 SB-0129
+
+| Field | Original Value | Verified Value | Status |
+|---|---|---|---|
+| Dataset | 10811 C/C++ Big-Vul functions | 10811 distinct functions after filtering | Match |
+| Original Dataset Size | Not recorded in Sample Size | 11823 vulnerable functions | Missing |
+| Tool | VulTeller, Joern, Flawfinder, Cppcheck | Matches | Match |
+| Precision | Not extracted | Cppcheck 11.9%; Flawfinder 3.9% | Missing |
+| Recall | Not extracted | Cppcheck 2.3%; Flawfinder 2.8% | Missing |
+| F1-score | Cppcheck 3.6%; Flawfinder 2.2% | Matches Table II | Match |
+| Unit of Analysis | Statement/line | Statement-level localization | Match |
+
+Resolution:
+- Add Precision and Recall to the Evidence Table.
+- Set Sample Size to 10,811 distinct vulnerable C/C++ functions.
+- Record the original Big-Vul size as 11,823 functions in the Dataset description.
+- Keep the results identified as statement-level localization metrics.
+
+### 3.3 SB-0202
+
+| Field | Original Value | Verified Value | Status |
+|---|---|---|---|
+| Dataset | Big-Vul C/C++ | Matches | Match |
+| Tool | LineVul, IVDetect, Cppcheck | Matches | Match |
+| Precision | 0.97 | 0.97 | Match |
+| Recall | 0.86 | 0.86 | Match |
+| F1-score | 0.91 | 0.91 | Match |
+| Unit of Analysis | Function and line | Function-level and line-level experiments | Match |
+| CWE-specific Result | Not fully recorded | TPR 87% (367/424) across reported Top-25 CWE subset | Additional evidence |
+
+Resolution:
+Add the CWE-specific TPR result to Main Findings. Do not attribute LineVul's function-level P/R/F1 values to Cppcheck.
+
+## 4. Discrepancy Summary
+
+| Paper ID | Field | Issue | Proposed Resolution |
+|---|---|---|---|
+| ACM-000369 | Unit of Analysis | Function/warning instead of file-level | Correct to file-level |
+| SB-0129 | Precision | Missing values | Add P values |
+| SB-0129 | Recall | Missing values | Add R values |
+| SB-0129 | Sample Size | Missing sample count | Add 10,811 |
+| SB-0202 | Main Findings | CWE-specific TPR not fully recorded | Add 87% (367/424) |
+
+## 5. Verification Progress
+
+| Item | Count |
+|---|---:|
+| Required papers | 18 |
+| Existing selected papers | 17 |
+| Additional paper required | 1 |
+| Full-text papers verified | 3 |
+| Papers awaiting full-text verification | 15 |
+| Issues identified for correction or completion | 5 |
+
+The discrepancy rate has not been finalized because the remaining selected papers have not yet been independently verified.
+
+## 6. Conclusion
+
+The preliminary review identified several extraction issues.
+
+ACM-000369 requires correction of its unit of analysis.
+
+SB-0129 requires additional quantitative extraction, particularly Precision, Recall, and sample size.
+
+SB-0202 has correctly recorded the main function-level Precision, Recall, and F1-score, but its CWE-specific TPR results should also be included in Main Findings.
+
+The crosscheck is still in progress. The remaining 15 selected papers must be compared with their full-text PDFs before the final discrepancy rate and crosscheck status can be reported.
