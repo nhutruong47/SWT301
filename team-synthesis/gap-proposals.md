@@ -1,5 +1,7 @@
 # Bốn gap nghiên cứu đề xuất
 
+**Cập nhật nguồn IC/EC 16/12/2026.** Đã nhận [bộ tiêu chí gốc](ie_criteria.md), IC-Y từ 2020. Ô B3 của workbook ghi thiết kế Accuracy Flawfinder/Cppcheck trên 50 cặp trước/sau sửa, khác nhánh RQ CWE của tài liệu này. [Biên bản đối chiếu](ic-ec-source-note.md) ghi rõ phạm vi và việc cần xác nhận. Bảng 29 hàng đã trích chưa được coi là 29 bài đều đạt lại IC/EC gốc, ví dụ E14 năm 2019 cần xử lý theo IC-Y.
+
 Ngày 15/12/2026, phiên bản 0.2. Căn cứ là sáu bản rq-check và Evidence Table 29 paper. Bảng dưới phân biệt số paper nêu hạn chế với số nhóm tác giả độc lập. Mức mạnh được ghi cho đúng phạm vi bằng chứng, còn RQ và phương pháp là đề xuất để nhóm xem xét.
 
 | Gap | Nội dung và loại | Bằng chứng trong 29 bài | Mức bằng chứng | Vai trò đề xuất |
