@@ -1,0 +1,10 @@
+\section{Proposed Method}
+The draft protocol freezes 100 vulnerable-labelled functions with specific CWE metadata, unique code hashes and at most one function per CVE. Pilot code hashes are excluded from the main pool. Snapshot provenance, source licenses and the sampling manifest must be retained before execution.
+
+Flawfinder 2.0.20 is proposed at minimum risk level 1, with levels 0 and 3 used for configuration sensitivity. The runner retains stdout, stderr, exit code, duration and the source hash, without executing the analysed C/C++ code.
+
+Let $N$ be the frozen sample size, $M$ the number of valid zero-warning functions, $n_g$ the number of sample functions with CWE $g$, and $m_g$ the corresponding count in the zero-warning subset. The descriptive contrast is
+\[
+\Delta_g=100\left(\frac{m_g}{M}-\frac{n_g}{N}\right).
+\]
+When $M=0$, this contrast is undefined. Execution failures are reported separately and a valid-run baseline is also required when failures remain. Statistical inference, thresholds and the approved sample plan must match the final approved proposal.

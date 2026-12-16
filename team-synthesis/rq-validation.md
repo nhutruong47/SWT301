@@ -1,10 +1,12 @@
 # Kiểm chứng RQ của nhóm SWT301
 
-**Phiên bản** 0.2, ngày 15/12/2026, bản tổng hợp để nhóm và giảng viên rà. Hồ sơ chưa có mã RQ chính thức hoặc xác nhận phê duyệt trên thẻ.
+**Cập nhật nguồn IC/EC 16/12/2026.** Đã nhận [bộ tiêu chí gốc](ie_criteria.md), IC-Y từ 2020. Ô B3 của workbook ghi thiết kế Accuracy Flawfinder/Cppcheck trên 50 cặp trước/sau sửa, khác nhánh RQ CWE của tài liệu này. [Biên bản đối chiếu](ic-ec-source-note.md) ghi rõ phạm vi và việc cần xác nhận. Bảng 29 hàng đã trích chưa được coi là 29 bài đều đạt lại IC/EC gốc, ví dụ E14 năm 2019 cần xử lý theo IC-Y.
 
-## 1. RQ nguyên văn trên thẻ và PICO
+**Phiên bản** 0.2, ngày 15/12/2026, bản tổng hợp để nhóm và giảng viên rà. Workbook gốc bổ sung ngày 16/12/2026 ghi mã thẻ SP27-W3-07 và một thiết kế khác; chưa có hồ sơ phê duyệt chuyển sang nhánh CWE của bản này.
 
-Nguyên văn dưới đây do bản của Dương dẫn từ sheet README của `SLR_Flawfinder_BigVul.xlsx`. Chưa nhận workbook hoặc ảnh thẻ gốc để xác nhận độc lập. Giữ nguyên câu đã dẫn khi ghi nhận lịch sử RQ.
+## 1. RQ từ các bản rq-check và PICO của nhánh CWE
+
+Câu dưới do bản của Dương dẫn từ sheet README của `SLR_Flawfinder_BigVul.xlsx`, thuộc lịch sử nhánh RQ CWE. Workbook IC/EC gốc vừa nhận ghi thiết kế Accuracy khác tại B3. Giữ câu Dương đã dẫn làm provenance của bản rq-check, không dùng nó thay nguyên văn đề tài gốc trong workbook.
 
 > Với Big-Vul (Fan et al., MSR 2020 CSV), subset of 100 functions with vul=1 and a CWE ID, fixed by commit id and CSV version, Flawfinder (default risk level), no AI used khác human baseline (làm trước khi xem AI) thế nào về tỷ lệ xuất hiện / tần suất (prevalence %) khi đánh giá 100 vulnerable C/C++ functions from Big-Vul and the Flawfinder warnings raised on them?
 
@@ -17,7 +19,7 @@ Nguyên văn dưới đây do bản của Dương dẫn từ sheet README của 
 | C | Tỷ lệ từng CWE trên toàn bộ cùng mẫu 100 hàm đã khóa. Khi có lỗi chạy còn tồn tại, trình bày thêm mốc trên phần chạy hợp lệ và giới hạn suy luận ở phần này. |
 | O | Δ_g = 100 × (m_g/M − n_g/N) điểm phần trăm. N là toàn mẫu tham chiếu, M là tập 0 cảnh báo hợp lệ, n_g/m_g là số hàm có CWE g trong từng tập. |
 
-Đổi C từ human baseline sang phân bố của chính mẫu là một đề xuất chỉnh thẻ, cần giảng viên xác nhận trước khi khóa proposal. Chưa có ngày thông báo hoặc bằng chứng giảng viên đã chấp thuận. Cách gọi “nhãn lỗ hổng” trong báo cáo là nhãn công bố của dataset.
+Trong nhánh CWE, đổi C từ human baseline sang phân bố của chính mẫu là một đề xuất điều chỉnh. So với thiết kế Accuracy ở B3 workbook gốc, nhánh này còn khác P, C và O. Hồ sơ chưa có ngày thông báo hoặc xác nhận phê duyệt thay đổi. Cách gọi “nhãn lỗ hổng” trong báo cáo là nhãn công bố của dataset.
 
 ## 2. Bằng chứng làm nền, N = 29 paper
 
@@ -25,7 +27,7 @@ Nguyên văn dưới đây do bản của Dương dẫn từ sheet README của 
 
 | Cổng | Điều kiện của mẫu môn học | Kết quả trên bảng 29 bài |
 |---|---|---|
-| P1 | Ít nhất 12 paper included trong bảng gộp | Đủ 29 dòng DOI khác nhau. Cần đối soát tư cách INCLUDE với inventory toàn nhóm trước khi công bố N cuối của SLR. |
+| P1 | Ít nhất 12 paper included trong bảng gộp | Có 29 dòng DOI khác nhau đã trích, chưa chốt đủ tư cách INCLUDE theo IC/EC gốc. E14 năm 2019 không đạt IC-Y; cần rà các bài còn lại và tính lại tập included trước khi chấm cổng này. |
 | P2 | Ít nhất 90% hàng có Tool/LLM | 29/29, 100%, đạt về độ đầy cột. |
 | P3 | Ít nhất 50% hàng có kết quả số | 29/29 có kết quả số và vị trí bảng/hình/trang, đạt về độ đầy cột. |
 | P4 | Ít nhất 50% hàng có hạn chế cụ thể | 25/29, 86,2%, đạt theo cách đếm thận trọng. E11, R0016, R0323 chưa có đoạn hạn chế xác minh. E04 đang là nhận xét so sánh công cụ, chưa dùng làm hạn chế tác giả tự nêu. |

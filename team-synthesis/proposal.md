@@ -1,5 +1,7 @@
 # Phân bố CWE trong các hàm Big-Vul không có cảnh báo Flawfinder
 
+**Cập nhật nguồn IC/EC 16/12/2026.** Đã nhận [bộ tiêu chí gốc](ie_criteria.md), IC-Y từ 2020. Ô B3 của workbook ghi thiết kế Accuracy Flawfinder/Cppcheck trên 50 cặp trước/sau sửa, khác nhánh RQ CWE của tài liệu này. [Biên bản đối chiếu](ic-ec-source-note.md) ghi rõ phạm vi và việc cần xác nhận. Bảng 29 hàng đã trích chưa được coi là 29 bài đều đạt lại IC/EC gốc, ví dụ E14 năm 2019 cần xử lý theo IC-Y.
+
 **Học phần** SWT301
 
 **Nhóm** nhóm thực hiện hồ sơ SLR tại repo nhutruong47/SWT301
@@ -10,7 +12,7 @@
 
 **Phiên bản** 0.2, bản đề xuất chờ nhóm và giảng viên phê duyệt
 
-**Thông tin hành chính** Mã đề tài, mã RQ trên thẻ và tên giảng viên chưa có trong bộ hồ sơ nhận. Điền theo thẻ gốc trước khi nộp.
+**Thông tin hành chính** Workbook gốc ghi thẻ SP27-W3-07 tại B3 với thiết kế Accuracy hai công cụ và 50 cặp trước/sau sửa. Proposal này đang theo nhánh CWE khác thiết kế đó; chưa nhận hồ sơ đổi RQ và tên giảng viên. Xem [đối chiếu nguồn](ic-ec-source-note.md).
 
 **Hỗ trợ và xung đột lợi ích** Công cụ AI hỗ trợ rà tài liệu, tính lại số liệu artifact và soạn bản thảo. Chưa có thông tin tài trợ hoặc xung đột lợi ích do các thành viên xác nhận. Ghi nhận đầy đủ trước khi nộp. Các dự đoán trong thiết kế thực nghiệm do Flawfinder tạo ra.
 
