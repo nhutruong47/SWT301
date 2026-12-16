@@ -1,5 +1,7 @@
 # Evidence Table — bản gộp của nhóm (merged)
 
+**Cập nhật nguồn IC/EC 16/12/2026.** Đã nhận [bộ tiêu chí gốc](ie_criteria.md), IC-Y từ 2020. Ô B3 của workbook ghi thiết kế Accuracy Flawfinder/Cppcheck trên 50 cặp trước/sau sửa, khác nhánh RQ CWE của tài liệu này. [Biên bản đối chiếu](ic-ec-source-note.md) ghi rõ phạm vi và việc cần xác nhận. Bảng 29 hàng đã trích chưa được coi là 29 bài đều đạt lại IC/EC gốc, ví dụ E14 năm 2019 cần xử lý theo IC-Y.
+
 **N = 29** bài sau khi lọc theo điểm phù hợp RQ và độ tin cậy.
 
 **Cơ sở dữ liệu gộp:** 5 file thành viên → **227 bài duy nhất** sau khi bỏ trùng theo DOI và theo tiêu đề (240 dòng thô − 13 dòng trùng; một file trùng hệt file khác nên tính là một nguồn). Trong đó **69 bài đã có dữ liệu trích xuất** (trước lọc; 6 bài được ≥ 2 file cùng trích). 158 bài còn lại chưa có dữ liệu trích xuất nên chưa đưa vào bảng được (đang chờ đọc toàn văn hoặc cần trích lại từ PDF gốc).
