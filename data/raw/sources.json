@@ -1,0 +1,26 @@
+{
+  "status": "PENDING_MAIN_SNAPSHOT",
+  "reviewed_date_local": "2026-12-16",
+  "sources": [
+    {
+      "role": "original_dataset",
+      "url": "https://github.com/ZeoVan/MSR_20_Code_vulnerability_CSV_Dataset",
+      "filename_documented_upstream": "all_c_cpp_release2.0.csv",
+      "revision": null,
+      "retrieved_at_utc": null,
+      "saved_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "repository_license": "MIT",
+      "license_url": "https://github.com/ZeoVan/MSR_20_Code_vulnerability_CSV_Dataset/blob/master/LICENSE",
+      "code_fragment_license": "Record each original source project and its license separately"
+    },
+    {
+      "role": "old_pilot_distribution",
+      "url": "https://huggingface.co/datasets/bstee615/bigvul",
+      "revision": null,
+      "license_verification": "pending for the selected distribution",
+      "note": "Old pilot record lacks a pinned revision. No claim of an identical snapshot."
+    }
+  ]
+}
