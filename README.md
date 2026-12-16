@@ -1,6 +1,6 @@
 # SWT301
 
-Hồ sơ nghiên cứu CWE trên Big-Vul với Flawfinder. [Tình trạng cấu trúc và phần còn thiếu](team-synthesis/repository-status.md) phân biệt tài liệu đã có, khung chuẩn bị và kết quả chưa thực hiện.
+Hồ sơ nhánh đề xuất CWE trên Big-Vul với Flawfinder. [Đối chiếu IC/EC gốc](team-synthesis/ic-ec-source-note.md) ghi rõ thiết kế Accuracy hai công cụ ở workbook ban đầu và phần khác với nhánh CWE hiện có. [Tình trạng cấu trúc và phần còn thiếu](team-synthesis/repository-status.md) phân biệt tài liệu đã có, khung chuẩn bị và kết quả chưa thực hiện.
 
 ## Hồ sơ nghiên cứu
 
