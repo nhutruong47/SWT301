@@ -4,7 +4,9 @@
 
 **Cơ sở dữ liệu gộp:** 5 file thành viên → **227 bài duy nhất** sau khi bỏ trùng theo DOI và theo tiêu đề (240 dòng thô − 13 dòng trùng; một file trùng hệt file khác nên tính là một nguồn). Trong đó **69 bài đã có dữ liệu trích xuất** (trước lọc; 6 bài được ≥ 2 file cùng trích). 158 bài còn lại chưa có dữ liệu trích xuất nên chưa đưa vào bảng được (đang chờ đọc toàn văn hoặc cần trích lại từ PDF gốc).
 
-## Tiêu chí lọc
+Bản này giữ 29 dòng của hồ sơ đã nhận. Cột Gần RQ và điểm lọc bên dưới thuộc các lượt chấm trước, có định nghĩa PICO khác nhau. Dùng [bản đồ PICO đã thống nhất](rq-evidence-map.md) và [biên bản kiểm chứng](rq-validation.md) cho RQ hiện tại.
+
+## Tiêu chí lọc đã dùng ở bản nhận đầu vào
 
 Chỉ xét bài đã có dữ liệu trích xuất đủ 10 cột. Điểm = 3 nếu ≥ 2 người cùng trích (kiểm chéo) + 2 × số chữ PICO khớp RQ (P, I, C, O) + số câu Tin cậy đạt (0–4) + 0,5 × số file chứa bài. Bài được giữ lại khi điểm ≥ 6,5, tức là gần RQ và có độ tin cậy từ khá trở lên; bảng xếp theo điểm giảm dần. Điểm và PICO nằm ở cột cuối để PL kiểm tra lại.
 
