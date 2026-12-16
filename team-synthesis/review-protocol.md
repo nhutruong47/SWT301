@@ -4,7 +4,7 @@ Phiên bản 0.1, ngày 16/12/2026. Đây là quy trình hợp nhất được �
 
 ## 1. Khóa phạm vi và phiên bản
 
-Nhóm xác nhận [IC/EC](ie_criteria.md), khoảng năm, vai trò preprint/survey và RQ/PICO trước khi rà đồng bộ. Ghi ngày, người xác nhận và Git commit làm mốc. Nội dung RQ, metric và threshold ở [proposal](proposal.md) đang chờ phê duyệt; mọi thay đổi sau phê duyệt phải có amendment.
+Áp dụng [IC/EC gốc](ie_criteria.md) từ workbook nhóm cung cấp, với năm công bố từ 2020, loại preprint chưa xuất bản và không tự loại review/SLR có đánh giá thực tế. Rà lại các hồ sơ đã dùng mốc hoặc quy tắc khác. [Đối chiếu nguồn và RQ](ic-ec-source-note.md) ghi thiết kế Accuracy hai công cụ ở B3, khác draft RQ CWE hiện có. Ghi ngày, người xác nhận và Git commit làm mốc. Nội dung RQ, metric và threshold ở [proposal](proposal.md) đang chờ phê duyệt; mọi thay đổi sau phê duyệt phải có amendment.
 
 ## 2. Tìm kiếm và provenance
 
