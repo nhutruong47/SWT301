@@ -30,7 +30,8 @@ Audit nhận biết tên cột lịch sử không phân biệt hoa/thường, v�
 
 | Đường dẫn | Trạng thái |
 |---|---|
-| [team-synthesis/ie_criteria.md](../team-synthesis/ie_criteria.md) | Bản tổng hợp, còn điểm nhóm cần chốt |
+| [team-synthesis/ie_criteria.md](../team-synthesis/ie_criteria.md) | Đã đối chiếu bộ gốc, IC-Y từ 2020 |
+| [team-synthesis/ic-ec-source-note.md](../team-synthesis/ic-ec-source-note.md) | Nguồn gốc tiêu chí và khác biệt Accuracy/CWE tại B3 |
 | [team-synthesis/review-protocol.md](../team-synthesis/review-protocol.md) | Quy trình đề xuất, chưa chứng nhận các bước con người |
 | [team-synthesis/authorship.md](../team-synthesis/authorship.md) | Có bảng đóng góp, còn xác nhận vai trò/tác giả |
 | [team-synthesis/evidence-table-merged.md](../team-synthesis/evidence-table-merged.md) | Đã có, 29 hàng evidence là phạm vi trích xuất |
@@ -38,7 +39,7 @@ Audit nhận biết tên cột lịch sử không phân biệt hoa/thường, v�
 | [team-synthesis/rq-evidence-map.md](../team-synthesis/rq-evidence-map.md) | Đã có |
 | [team-synthesis/rq-validation.md](../team-synthesis/rq-validation.md) | Đã có, thiết kế chờ phê duyệt |
 | [team-synthesis/proposal.md](../team-synthesis/proposal.md) | Đã có bản dự thảo |
-| [team-synthesis/proposal_en.docx](../team-synthesis/proposal_en.docx) | Đã có bản Word |
+| [team-synthesis/proposal_en.docx](../team-synthesis/proposal_en.docx) | Bản Word v0.2, đọc kèm đối chiếu IC/EC gốc mới nhận; chưa chuyển thiết kế nghiên cứu |
 | [data/raw/README.md](../data/raw/README.md) | Có nguồn và thông tin license; chưa tải snapshot |
 | [data/raw/sources.json](../data/raw/sources.json) | Provenance template, revision/hash chính chưa khóa |
 | [data/pilot_sample.csv](../data/pilot_sample.csv) | Khung CSV, 0 hàng dữ liệu |
@@ -77,9 +78,9 @@ Audit nhận biết tên cột lịch sử không phân biệt hoa/thường, v�
 
 ## Các việc cần dữ liệu hoặc xác nhận thật
 
-1. Chốt phạm vi năm và vai trò preprint/survey, hòa giải PRISMA theo ID/DOI trước khi nộp số tổng.
+1. Áp IC/EC gốc từ workbook: IC-Y từ 2020, IC-T và EC-N đúng định nghĩa; rà các quyết định lệch và hòa giải PRISMA theo ID/DOI.
 2. Hoàn tất cột provenance còn thiếu và biên bản kiểm chéo độc lập, xác nhận khả năng đọc PDF từng bài.
-3. Phê duyệt RQ/metric/threshold; khóa snapshot và manifest pilot/main tách hash; hoàn tất nhãn và phân công người kiểm.
+3. Xác nhận phiên bản RQ: B3 workbook gốc là Accuracy Flawfinder/Cppcheck trên 50 cặp, draft hiện có là CWE; cần hồ sơ đổi nếu giữ nhánh CWE, rồi khóa thiết kế và manifest.
 4. Chạy pipeline, đối chiếu số đếm và mẫu số, hoàn thiện kiểm định thăm dò Fisher/Holm, xuất figures từ kết quả thật.
 5. Viết kết quả/thảo luận, kiểm nguồn và xuất paper cuối. Slide tiếp tục ngoài phạm vi hiện tại.
 
