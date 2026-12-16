@@ -1,0 +1,38 @@
+[
+  {
+    "N": 100,
+    "ng": 10,
+    "p_fn_rest": 0.8,
+    "p_fn_group": 0.95,
+    "expected_delta_pp": 1.65644171779141,
+    "power_unadjusted": 0.0013191635884200375,
+    "power_bonferroni_four": 9.29675791110288e-06
+  },
+  {
+    "N": 100,
+    "ng": 20,
+    "p_fn_rest": 0.8,
+    "p_fn_group": 0.95,
+    "expected_delta_pp": 2.8915662650602387,
+    "power_unadjusted": 0.2595170356558573,
+    "power_bonferroni_four": 0.08747540492212233
+  },
+  {
+    "N": 100,
+    "ng": 20,
+    "p_fn_rest": 0.5,
+    "p_fn_group": 0.8,
+    "expected_delta_pp": 8.57142857142857,
+    "power_unadjusted": 0.7029929903478251,
+    "power_bonferroni_four": 0.4618930580896635
+  },
+  {
+    "N": 200,
+    "ng": 40,
+    "p_fn_rest": 0.5,
+    "p_fn_group": 0.8,
+    "expected_delta_pp": 8.57142857142857,
+    "power_unadjusted": 0.9433074043024795,
+    "power_bonferroni_four": 0.8460437671469397
+  }
+]
