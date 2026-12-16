@@ -1,5 +1,15 @@
 # SWT301
 
+Hồ sơ nghiên cứu CWE trên Big-Vul với Flawfinder. [Tình trạng cấu trúc và phần còn thiếu](team-synthesis/repository-status.md) phân biệt tài liệu đã có, khung chuẩn bị và kết quả chưa thực hiện.
+
+## Hồ sơ nghiên cứu
+
+- RBL-1, [tiêu chí IC/EC](team-synthesis/ie_criteria.md), [review protocol](team-synthesis/review-protocol.md), [authorship](team-synthesis/authorship.md), [evidence gộp](team-synthesis/evidence-table-merged.md), [PRISMA lịch sử](team-synthesis/prisma-team.md), [bản đồ PICO](team-synthesis/rq-evidence-map.md).
+- RBL-2, [RQ Validation](team-synthesis/rq-validation.md) và [bốn gap cùng lý do lựa chọn](team-synthesis/gap-proposals.md).
+- RBL-3, [proposal Việt](team-synthesis/proposal.md) và [proposal Anh](team-synthesis/proposal_en.docx).
+- Khung RBL-4, [nguồn dữ liệu](data/raw/README.md), [hướng dẫn script](scripts/README.md), [kết quả/log](results/README.md) và [quyết định kỹ thuật](notes.md).
+- Khung RBL-5, [bản thảo LaTeX](paper/README.md), [figures](figures/README.md). [Trạng thái slide](presentation/README.md) theo yêu cầu hiện tại.
+
 ## Đóng góp qua GitHub
 
 1. Tạo nhánh `feature/<ten-cong-viec>` từ `main` cho mỗi phần việc.
